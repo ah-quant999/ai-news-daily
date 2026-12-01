@@ -1,0 +1,360 @@
+{
+ "generated_at": "2026-12-02T01:04:54.516577+08:00",
+ "window": [
+  "2026-12-01T00:00:00+08:00",
+  "2026-12-02T00:00:00+08:00"
+ ],
+ "items": [
+  {
+   "source": "量子位",
+   "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+   "link": "https://www.qbitai.com/2026/12/514312.html",
+   "summary": "“造车不是主要瓶颈了”",
+   "published": "2026-12-01T23:03:19+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+   "link": "https://www.qbitai.com/2026/12/514272.html",
+   "summary": "技术红利正在向建模之外的制作链条扩散。",
+   "published": "2026-12-01T21:33:08+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+   "link": "https://www.qbitai.com/2026/12/514239.html",
+   "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+   "published": "2026-12-01T18:30:08+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+   "link": "https://www.qbitai.com/2026/12/514193.html",
+   "summary": "用更少的Token，兑现更强的智能。",
+   "published": "2026-12-01T17:39:13+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+   "link": "https://www.qbitai.com/2026/12/514133.html",
+   "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+   "published": "2026-12-01T17:25:58+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+   "link": "https://www.qbitai.com/2026/12/514127.html",
+   "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+   "published": "2026-12-01T13:02:59+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+   "link": "https://www.qbitai.com/2026/12/514115.html",
+   "summary": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
+   "published": "2026-12-01T12:01:15+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+   "link": "https://www.qbitai.com/2026/12/514071.html",
+   "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
+   "published": "2026-12-01T11:45:57+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
+   "link": "https://www.qbitai.com/2026/12/514038.html",
+   "summary": "不必从头训模型",
+   "published": "2026-12-01T08:40:23+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+   "link": "https://www.qbitai.com/2026/12/514008.html",
+   "summary": "全球AI前沿研究，又盯上了游戏",
+   "published": "2026-12-01T08:33:12+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Huang defends China chip strategy, denies national security violations",
+   "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+   "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+   "published": "2026-12-01T23:10:22+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+   "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+   "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+   "published": "2026-12-01T22:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+   "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+   "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+   "published": "2026-12-01T16:30:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+   "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+   "published": "2026-12-01T16:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+   "published": "2026-12-01T05:17:40+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+   "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+   "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+   "published": "2026-12-01T04:09:28+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+   "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+   "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+   "published": "2026-12-01T01:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Google backtracks on controversial AI training policy",
+   "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+   "published": "2026-12-01T00:44:41+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+   "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+   "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+   "published": "2026-12-01T00:15:45+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Is accountability coming for Trump administration's war on science?",
+   "link": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
+   "summary": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
+   "published": "2026-12-01T23:14:44+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+   "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+   "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+   "published": "2026-12-01T06:19:21+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "China’s new export rules may block US access to robotics hardware",
+   "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+   "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+   "published": "2026-12-01T06:07:30+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Apple launches its first (RED) products in three years",
+   "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+   "summary": "(RED) Apple products return for World AIDS day.",
+   "published": "2026-12-01T05:27:12+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Amazon takes another shot at productivity software, this time with AI agents",
+   "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+   "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+   "published": "2026-12-01T04:13:36+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
+   "link": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
+   "summary": "FCC targeting TV broadcasters \"on dozens of different fronts,\" Brendan Carr says.",
+   "published": "2026-12-01T03:38:05+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+   "link": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+   "summary": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
+   "published": "2026-12-01T02:28:09+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+   "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+   "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+   "published": "2026-12-01T01:22:08+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "派早报：英伟达扩大国家安全与出口管制合规措施等",
+   "link": "https://sspai.com/post/119840",
+   "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ... 查看全文",
+   "published": "2026-12-01T08:21:28+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+   "link": "https://sspai.com/post/119669",
+   "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+   "published": "2026-11-30T14:57:52+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+   "link": "https://sspai.com/post/119766",
+   "summary": "Anthropic 否认 Claude 故意破坏行为 OpenAI 反诉苹果窃密 SpaceX 与特斯拉接近达成合并 华为以特朗普命名总部走廊 Starlink 限速制约乌军无人机作战 多家电动自行车企业被约谈要求妥善处理退车 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+   "published": "2026-11-30T07:29:35+08:00"
+  },
+  {
+   "source": "Hacker News",
+   "title": "How to run a fleet of AI coding agents unattended: roles, protocol, gates, and t",
+   "link": "https://verygood.ventures/blog/building-with-an-agent-fleet/",
+   "summary": "",
+   "published": "2026-12-01T17:00:36Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Velorn – Open-source video editor with AI generation built in",
+   "link": "https://github.com/VelornLabs/velorn",
+   "summary": "",
+   "published": "2026-12-01T17:00:15Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Catch up on Hinge chats from ChatGPT or Claude",
+   "link": "https://github.com/f0rr0/hinge-mcp",
+   "summary": "",
+   "published": "2026-12-01T16:55:28Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "At Revolut, I failed to launch our international markets on time",
+   "link": "https://twitter.com/alanchanguk/status/2127779767017460091",
+   "summary": "",
+   "published": "2026-12-01T16:54:31Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "GoLand Intelligence Now Available in Cursor and VS Code",
+   "link": "https://blog.jetbrains.com/go/2026/11/25/go-by-goland-public-preview/",
+   "summary": "",
+   "published": "2026-12-01T16:53:04Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Stanford CS 329Z: Engineering AI Agents",
+   "link": "https://cs329z.stanford.edu/",
+   "summary": "",
+   "published": "2026-12-01T16:47:34Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: The Math Fell – a ledger of AI claims to have solved math problems",
+   "link": "https://mathfell.com",
+   "summary": "",
+   "published": "2026-12-01T16:43:35Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "First Day of the MS Paint Cutaway Advent Calendar",
+   "link": "https://bsky.app/profile/covertshores.bsky.social/post/3n3m7ahgx3s2x",
+   "summary": "",
+   "published": "2026-12-01T16:42:49Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Why Companies Are Racing to Build Smaller, Custom AI",
+   "link": "https://www.wsj.com/cio-journal/why-companies-are-racing-to-build-smaller-custom-ai-9fd49708",
+   "summary": "",
+   "published": "2026-12-01T16:39:02Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude projects are now in beta on Team and Enterprise plans",
+   "link": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+   "summary": "",
+   "published": "2026-12-01T16:39:02Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Dangling DNS in 43 State and Local Gov Domains",
+   "link": "https://www.sh.consulting/blog/government-dangling-dns-records",
+   "summary": "",
+   "published": "2026-12-01T16:37:43Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Mference – Pvt everyday AI for everyday Macs",
+   "link": "https://github.com/NeelM0906/Mference",
+   "summary": "",
+   "published": "2026-12-01T16:37:19Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Nvidia Launches Vera Rubin NVL72 Space Computing Platform",
+   "link": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+   "summary": "",
+   "published": "2026-12-01T16:37:15Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Hackers breach Air Force's \"Cloud One\" computing environment",
+   "link": "https://federalnewsnetwork.com/air-force/2026/11/hackers-breach-air-forces-cloud-one-computing-environment/",
+   "summary": "",
+   "published": "2026-12-01T16:36:09Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Leaktap, find and scrub secrets in Claude/Codex/MCP logs",
+   "link": "https://github.com/vssinghh/leaktap",
+   "summary": "",
+   "published": "2026-12-01T16:35:00Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "link": "https://openai.com/index/openai-aws-reinvent-2026/",
+   "summary": "",
+   "published": "2026-12-01T16:34:33Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Private Serverless Pi Agents with Matrix Runpod, and Openrouter",
+   "link": "https://github.com/rwhaling/fuchikoma",
+   "summary": "",
+   "published": "2026-12-01T16:33:25Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "What 122 consumers built with an agent builder",
+   "link": "https://agentmart.to/blog/what-people-built-with-an-agent-builder",
+   "summary": "",
+   "published": "2026-12-01T16:32:44Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Anthropic CEO asks new hires to tell rival companies why they turned them down",
+   "link": "https://fortune.com/2026/12/01/anthropic-ceo-dario-amodei-asks-new-hires-tell-others-why-they-turned-them-down-tech-talent-battles-amid-safety-concerns/",
+   "summary": "",
+   "published": "2026-12-01T16:30:32Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Why Pilots Reduce Speed Before Crossing into Oceanic Airspace",
+   "link": "https://simpleflying.com/why-pilots-slow-oceanic-crossings/",
+   "summary": "",
+   "published": "2026-12-01T16:30:26Z"
+  }
+ ],
+ "total": 50
+}
