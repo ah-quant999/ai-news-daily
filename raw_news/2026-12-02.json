@@ -1,0 +1,360 @@
+{
+ "generated_at": "2026-12-03T06:26:56.448266+08:00",
+ "window": [
+  "2026-12-02T00:00:00+08:00",
+  "2026-12-03T00:00:00+08:00"
+ ],
+ "items": [
+  {
+   "source": "量子位",
+   "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+   "link": "https://www.qbitai.com/2026/12/514404.html",
+   "summary": "万亿参数，2200 Token/s",
+   "published": "2026-12-02T14:22:10+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+   "link": "https://www.qbitai.com/2026/12/514400.html",
+   "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+   "published": "2026-12-02T14:04:44+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
+   "link": "https://www.qbitai.com/2026/12/514391.html",
+   "summary": "12月9日，锁定MEET2027智能未来大会",
+   "published": "2026-12-02T11:17:08+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
+   "link": "https://www.qbitai.com/2026/12/514369.html",
+   "summary": "李斌：蔚来在国内还有翻倍空间",
+   "published": "2026-12-02T10:10:47+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+   "link": "https://www.qbitai.com/2026/12/514331.html",
+   "summary": "明年要把72颗Rubin送进太空",
+   "published": "2026-12-02T08:05:16+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+   "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+   "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+   "published": "2026-12-02T22:35:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "AWS is making Anthropic Claude available on-premises for the first time",
+   "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
+   "published": "2026-12-02T22:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+   "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+   "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+   "published": "2026-12-02T21:01:50+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+   "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+   "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+   "published": "2026-12-02T21:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Motional goes driverless in Las Vegas",
+   "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+   "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+   "published": "2026-12-02T21:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+   "published": "2026-12-02T07:45:58+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "You can now use Claude by talking to your Apple Watch",
+   "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+   "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+   "published": "2026-12-02T07:25:16+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+   "published": "2026-12-02T05:31:12+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+   "published": "2026-12-02T05:21:29+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "There’s a lot of open-source robotics data all of a sudden",
+   "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+   "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+   "published": "2026-12-02T04:50:04+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+   "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+   "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+   "published": "2026-12-02T04:16:23+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Meta’s Muse Charm is officially on sale",
+   "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+   "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+   "published": "2026-12-02T04:11:18+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+   "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+   "published": "2026-12-02T02:59:25+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+   "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+   "published": "2026-12-02T01:45:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+   "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+   "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+   "published": "2026-12-02T01:15:52+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Professor says West Point fired him for challenging climate science censorship",
+   "link": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
+   "summary": "His lawsuit claims the academy censored climate science and violated his speech rights.",
+   "published": "2026-12-02T22:01:21+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "You can now hail a robotaxi through Uber in Las Vegas",
+   "link": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+   "summary": "The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
+   "published": "2026-12-02T21:00:22+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Do adults need a measles booster vaccine? It's complicated.",
+   "link": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
+   "summary": "The quick guide for protecting yourself against measles now that it's back",
+   "published": "2026-12-02T20:00:02+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "German company sets its sights on super heavy rocket after historic launch",
+   "link": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+   "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
+   "published": "2026-12-02T05:21:33+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+   "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+   "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+   "published": "2026-12-02T03:17:08+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
+   "link": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
+   "summary": "New features are rolling out on Android starting today.",
+   "published": "2026-12-02T03:00:41+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+   "link": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+   "summary": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
+   "published": "2026-12-02T02:40:54+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
+   "link": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
+   "summary": "Best Buy said it would stop selling physical movie discs in 2024.",
+   "published": "2026-12-02T02:30:04+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
+   "link": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
+   "summary": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"",
+   "published": "2026-12-02T02:07:21+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+   "link": "https://sspai.com/post/119669",
+   "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+   "published": "2026-11-30T14:57:52+08:00"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: AgentKit – Sandboxing AI agents with Linux namespaces",
+   "link": "https://github.com/Zivora-Logic-Ventures/agentkit-cli",
+   "summary": "",
+   "published": "2026-12-02T22:22:50Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Floppy Emu Reboot and Brainstorming",
+   "link": "https://www.bigmessowires.com/2026/12/01/floppy-emu-reboot-and-brainstorming/",
+   "summary": "",
+   "published": "2026-12-02T22:20:46Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Nearly half of US states failing at child labor protections, report finds",
+   "link": "https://www.theguardian.com/us-news/2026/dec/02/us-child-labor-protections-report",
+   "summary": "",
+   "published": "2026-12-02T22:11:19Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AWS Context: a governed business-meaning graph for AI agents, now GA",
+   "link": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+   "summary": "",
+   "published": "2026-12-02T22:03:51Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Price Hikes and Layoffs at JetBrains",
+   "link": "https://gamedev.net/news/7441-price-hikes-layoffs-at-jetbrains/",
+   "summary": "",
+   "published": "2026-12-02T21:59:09Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Local Agentic Coding Free",
+   "link": "https://github.com/wondergeorge/george-coder",
+   "summary": "",
+   "published": "2026-12-02T21:58:16Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI Brain Fry: What worked for me",
+   "link": "https://namirsab.dev/blog/ai-brain-fry-what-worked-for-me/",
+   "summary": "",
+   "published": "2026-12-02T21:58:11Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows",
+   "link": "https://openai.com/index/expanding-our-salesforce-partnership/",
+   "summary": "",
+   "published": "2026-12-02T21:55:43Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Mference – 100% Private AI for Macs",
+   "link": "https://github.com/NeelM0906/Mference",
+   "summary": "",
+   "published": "2026-12-02T21:54:39Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "New map of the Milky Way reveals billions of stars in unprecedented detail",
+   "link": "https://www.msn.com/en-us/science/astronomy/ar-AA2iJeL8",
+   "summary": "",
+   "published": "2026-12-02T21:49:43Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Freehand, Microsoft's minimal harness for strong LLMs",
+   "link": "https://github.com/microsoft/FreeHand",
+   "summary": "",
+   "published": "2026-12-02T21:44:56Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "ChatGPT/Codex/Dot can't archive its own chats",
+   "link": "https://help.openai.com/en/articles/8809935-deleting-and-archiving-chats-in-chatgpt",
+   "summary": "",
+   "published": "2026-12-02T21:33:30Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AurionMail: E2EE suite (CryptPad/Stalwart) with single-password UX",
+   "link": "https://github.com/Aurion-Mail/docs",
+   "summary": "",
+   "published": "2026-12-02T21:33:22Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: I trained a 326M language model from scratch on one RTX 3060 Ti",
+   "link": "https://github.com/luka0x12/Lyra",
+   "summary": "",
+   "published": "2026-12-02T21:30:41Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "summary": "",
+   "published": "2026-12-02T21:26:00Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Rotabell – Open-source, single-container on-call and alert escalation",
+   "link": "https://github.com/hermes-lekkas/rotabell-oss",
+   "summary": "",
+   "published": "2026-12-02T21:24:41Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Minneapolis–St. Paul Airport",
+   "link": "https://tinymsp.app/",
+   "summary": "",
+   "published": "2026-12-02T21:22:33Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Learn from Microsoft: Transform software development through an agentic platform",
+   "link": "https://developer.microsoft.com/blog/learn-from-microsoft-transform-software-development-through-an-agentic-platform/",
+   "summary": "",
+   "published": "2026-12-02T21:12:06Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Amazon Ergo AI Model",
+   "link": "https://aws.amazon.com/products/ergo/",
+   "summary": "",
+   "published": "2026-12-02T21:11:35Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Why Developers Can't Think Clearly About AI [video]",
+   "link": "https://www.youtube.com/watch?v=uSjBA6MIcW4",
+   "summary": "",
+   "published": "2026-12-02T21:11:34Z"
+  }
+ ],
+ "total": 50
+}
