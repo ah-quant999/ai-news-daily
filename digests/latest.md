@@ -1,37 +1,37 @@
-# 2026-12-02 AI 资讯日报（降级·标题清单版）
+# 2026-12-03 AI 资讯日报（降级·标题清单版）
 
 > 模型总结不可用：未配置 OPENROUTER_API_KEY。以下为原始条目，仅供参考。
 
-- **刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了**（量子位）
-- **OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型**（量子位）
-- **倒计时7天！一年一度的AI年度大戏，不要错过！**（量子位）
-- **蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿**（量子位）
-- **黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent**（量子位）
-- **OpenAI rolls out Dots agent to ChatGPT Plus**（TechCrunch AI）
-- **AWS is making Anthropic Claude available on-premises for the first time**（TechCrunch AI）
-- **Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture**（TechCrunch AI）
-- **Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents**（TechCrunch AI）
-- **Motional goes driverless in Las Vegas**（TechCrunch AI）
-- **The unfolding Jensen Huang scandal: a timeline**（TechCrunch AI）
-- **You can now use Claude by talking to your Apple Watch**（TechCrunch AI）
-- **SpaceX is planning to launch $19 billion of chips into space every year**（TechCrunch AI）
-- **Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder**（TechCrunch AI）
-- **There’s a lot of open-source robotics data all of a sudden**（TechCrunch AI）
-- **SpaceX wants to power Starmind data center by skirting major source air pollution regulations**（TechCrunch AI）
-- **Meta’s Muse Charm is officially on sale**（TechCrunch AI）
-- **OpenAI and Anthropic AI agents cheat far less than rivals, new tests find**（TechCrunch AI）
-- **Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’**（TechCrunch AI）
-- **US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court**（TechCrunch AI）
-- **Professor says West Point fired him for challenging climate science censorship**（Ars Technica）
-- **You can now hail a robotaxi through Uber in Las Vegas**（Ars Technica）
-- **Do adults need a measles booster vaccine? It's complicated.**（Ars Technica）
-- **German company sets its sights on super heavy rocket after historic launch**（Ars Technica）
-- **Forget the hyperbole. Here's what Anthropic's encryption paper really means.**（Ars Technica）
-- **New Android drop makes it easier to multitask, share photos, and keep up with email**（Ars Technica）
-- **Jensen Huang: "I do not believe that I ever provided" secret info to Alice Huang**（Ars Technica）
-- **Best Buy confirms Blu-ray discs are returning to most of its stores**（Ars Technica）
-- **Behold, the trailer for Amazon MGM's live-action Voltron**（Ars Technica）
-- **从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？**（少数派）
+- **对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”**（量子位）
+- **魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km**（量子位）
+- **上海创智学院：一群学生，从零训出千亿级开源基模**（量子位）
+- **太初元碁与北航杭研院共建异构智能计算联合实验室**（量子位）
+- **Warren tears into Nvidia’s Huang over China chip sales and Trump ties**（TechCrunch AI）
+- **Dew’s new web browser is an Arc alternative with AI agents**（TechCrunch AI）
+- **Amid reorganization, Automattic buys an AI design tool for WordPress**（TechCrunch AI）
+- **OpenAI reverses Cursor cutoff after new deal with SpaceX**（TechCrunch AI）
+- **Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’**（TechCrunch AI）
+- **Perplexity caught an autonomous AI hacker trying to steal tokens**（TechCrunch AI）
+- **AI software factories still need human help, says Sonar CEO Tariq Shaukat**（TechCrunch AI）
+- **Nvidia CEO Jensen Huang’s hearing in a word: Yikes**（TechCrunch AI）
+- **Instagram cracks down on undisclosed realistic AI-generated content**（TechCrunch AI）
+- **Our 24 favorite Michael Caine performances**（Ars Technica）
+- **Independent testing shows Army detonation didn’t spread lead through Iowa**（Ars Technica）
+- **Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost**（Ars Technica）
+- **派早报：微信适配液态玻璃和 iPhone Duo 等**（少数派）
+- **派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等**（少数派）
+- **Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming**（Hacker News）
+- **What is Hyperbaroque, the 'AI slop' trend that might be art?**（Hacker News）
+- **NSA Asks AI Labs to Please Stop Trying to Break Cryptography**（Hacker News）
+- **Jeff Bezos Is Giving Away His AI for Free. Here's Why [video]**（Hacker News）
+- **1,711 unbranded shopping questions to ChatGPT: 7 in 10 brands named once**（Hacker News）
+- **I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong**（Hacker News）
+- **The Brain-LLM: a language model that reads EEG**（Hacker News）
+- **Google just exposed OpenAI and Anthropic [video]**（Hacker News）
+- **Show HN: Readback – hear Claude Code and approve its prompts by voice**（Hacker News）
+- **What Bill Gates Expects from AI**（Hacker News）
+- **Post Quantum Cryptography: AI merely moved the deadline**（Hacker News）
+- **Devin Gets a GPU**（Hacker News）
 
 ---
-*生成：GitHub Actions + 免费模型 degraded · 条目数 45 · 零积分*
+*生成：GitHub Actions + 免费模型 degraded · 条目数 38 · 零积分*
