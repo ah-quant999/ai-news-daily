@@ -1,37 +1,37 @@
-# 2026-12-04 AI 资讯日报（降级·标题清单版）
+# 2026-12-05 AI 资讯日报（降级·标题清单版）
 
 > 模型总结不可用：未配置 OPENROUTER_API_KEY。以下为原始条目，仅供参考。
 
-- **奥特曼马斯克握手言和！Grok Build重获全系GPT-6**（量子位）
-- **豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样**（量子位）
-- **SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇**（量子位）
-- **面壁智能周树峰：密度定律推动智能从云端走向端侧**（量子位）
-- **开源中国D轮融资完成 穿越周期筑牢开发者底座**（量子位）
-- **AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题**（量子位）
-- **登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora**（量子位）
-- **认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布**（量子位）
-- **The biggest obstacle to runaway AI is paying for compute**（TechCrunch AI）
-- **Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate**（TechCrunch AI）
-- **Jensen Huang lied to Congress and should be prosecuted, Warren says**（TechCrunch AI）
-- **Vibe-coding startups look to advertising for growth, but spam risks loom**（TechCrunch AI）
-- **The most important indicator in AI hasn’t turned red yet**（TechCrunch AI）
-- **Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling**（TechCrunch AI）
-- **‘The board did not ask me to leave,’ Jensen Huang says**（TechCrunch AI）
-- **Huang explains why Nvidia banned Megaspeed in June 2025**（TechCrunch AI）
-- **Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup**（TechCrunch AI）
-- **Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive**（Ars Technica）
-- **Amazon tightens safety rules after AI toys teach kids about knives and sex**（Ars Technica）
-- **Google gives Googlebook OS some much-needed attention in big December update**（Ars Technica）
-- **Ukraine’s robot missions and Russian war casualties both reach record highs**（Ars Technica）
+- **DeepSeek爆改成循环Transformer！4张GPU就能循环8轮**（量子位）
+- **Claude预训练loss曲线公开！烧掉的算力远低预期**（量子位）
+- **上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品**（量子位）
+- **刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！**（量子位）
+- **刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑**（量子位）
+- **最新研究：失眠怕不是缺维D了**（量子位）
+- **Claude之父：黄仁勋是个贪婪的人**（量子位）
+- **给机器人算时薪、给skill建工厂，逐际动力又爆非共识了**（量子位）
+- **In new SEC filing, Nvidia faults its own bosses as Huang probe continues**（TechCrunch AI）
+- **OpenAI’s annualized revenue reportedly hovers at $50B**（TechCrunch AI）
+- **TSMC adds $100B to Arizona factory because everyone is thirsty for chips**（TechCrunch AI）
+- **OpenAI is restricting its independent evaluators, Apollo Research exec says**（TechCrunch AI）
+- **Jensen Huang’s testimony has made Nvidia’s mess a lot bigger**（TechCrunch AI）
+- **California to chatbot-weary customers: Starting in 2027, you can demand a human agent**（Ars Technica）
+- **“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing**（Ars Technica）
+- **Ars Live: How to make sure AI benefits society**（Ars Technica）
+- **The European Space Agency is seeking its own human spaceflight program**（Ars Technica）
 - **派早报：微信适配液态玻璃和 iPhone Duo 等**（少数派）
-- **派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等**（少数派）
-- **Ask HN: How are human creators distinguishing their work now in a sea of AI slop**（Hacker News）
-- **What Actually Works With Coding Agents Heading Into 2027**（Hacker News）
-- **Avoid 256-bit ECC. AI solved elliptic curve discrete logarithm problem**（Hacker News）
-- **Show HN: I've built contextzip, a tool to package codebase for a free AI chat**（Hacker News）
-- **Show HN: GitVolt 2.0, rewritten using GPUI performance improvements**（Hacker News）
-- **I made a AI tutor, now its teaching in my uni for $0.0103 USD**（Hacker News）
-- **Experimenting with AI agents to make new browser engine from scratch**（Hacker News）
+- **Show HN: I have $200 Claude API credits**（Hacker News）
+- **Show HN: We passively audited 100 indie apps (77% fail DMARC, 40% lack headers)**（Hacker News）
+- **UC freshmen are failing math because students lack 'basic principles of logic,'**（Hacker News）
+- **Hermitbox: Sandboxes for your agents, on your machines**（Hacker News）
+- **Balltoss – Comma.ai Challenge**（Hacker News）
+- **Agent Barter**（Hacker News）
+- **We don't need an agent orchestrator. iTerm2 is enough**（Hacker News）
+- **Upto 5x verified outcomes vs. plain Claude Code – SWE Benchmark Verified**（Hacker News）
+- **Pleione: An all-in-one AI playground**（Hacker News）
+- **• Matching GPT-4's 100k tokenizer compression with a 32k vocabulary**（Hacker News）
+- **Vino developer stands up against Synaptics legal threats**（Hacker News）
+- **Show HN: AirMind – Zig and Metal Qwen4-35B engine and local agent for 16GB Macs**（Hacker News）
 
 ---
-*生成：GitHub Actions + 免费模型 degraded · 条目数 43 · 零积分*
+*生成：GitHub Actions + 免费模型 degraded · 条目数 38 · 零积分*
