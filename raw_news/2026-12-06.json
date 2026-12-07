@@ -1,0 +1,311 @@
+{
+ "generated_at": "2026-12-07T17:30:36.252418+08:00",
+ "window": [
+  "2026-12-06T00:00:00+08:00",
+  "2026-12-07T00:00:00+08:00"
+ ],
+ "items": [
+  {
+   "source": "量子位",
+   "title": "评测，正在成为端侧AI的“最后一公里”",
+   "link": "https://www.qbitai.com/2026/12/515814.html",
+   "summary": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
+   "published": "2026-12-07T16:03:39+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
+   "link": "https://www.qbitai.com/2026/12/515803.html",
+   "summary": "算力基础设施发展迎来基于RSI的第三次跃迁",
+   "published": "2026-12-07T15:47:59+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "就在周三！MEET2027就要来了！",
+   "link": "https://www.qbitai.com/2026/12/515731.html",
+   "summary": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！",
+   "published": "2026-12-07T15:26:50+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+   "link": "https://www.qbitai.com/2026/12/515753.html",
+   "summary": "还有福利可以领取",
+   "published": "2026-12-07T15:21:56+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
+   "link": "https://www.qbitai.com/2026/12/515687.html",
+   "summary": "奥特曼：我根本没派活",
+   "published": "2026-12-07T14:21:22+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+   "link": "https://www.qbitai.com/2026/12/515669.html",
+   "summary": "模型、数据、训练框架都开源了",
+   "published": "2026-12-07T12:55:49+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
+   "link": "https://www.qbitai.com/2026/12/515661.html",
+   "summary": "大规模回环DiT视频生成模型即将发布",
+   "published": "2026-12-07T11:48:56+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
+   "link": "https://www.qbitai.com/2026/12/515631.html",
+   "summary": "千禧年七大难题在ShoaI开启全网直播",
+   "published": "2026-12-07T11:47:18+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
+   "link": "https://www.qbitai.com/2026/12/515608.html",
+   "summary": "12 月 3 日，2026 通明湖论坛在北京经济技术开发区正式启幕",
+   "published": "2026-12-07T11:25:08+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+   "link": "https://www.qbitai.com/2026/12/515599.html",
+   "summary": "Agent框架也有苦涩的教训",
+   "published": "2026-12-06T12:13:24+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+   "published": "2026-12-06T04:22:40+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+   "published": "2026-12-06T02:51:03+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Jensen Huang does not recall",
+   "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+   "published": "2026-12-06T00:45:11+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+   "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+   "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+   "published": "2026-12-07T01:29:12+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+   "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+   "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+   "published": "2026-12-06T20:15:42+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+   "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+   "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+   "published": "2026-12-05T06:52:03+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+   "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+   "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+   "published": "2026-12-05T05:12:07+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Ars Live: How to make sure AI benefits society",
+   "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+   "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+   "published": "2026-12-05T03:48:39+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "The European Space Agency is seeking its own human spaceflight program",
+   "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+   "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+   "published": "2026-12-05T02:27:06+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+   "link": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+   "summary": "Help yourself to prizes by helping us raise money for good causes.",
+   "published": "2026-12-04T20:00:10+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+   "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+   "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+   "published": "2026-12-04T05:38:30+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "派早报：特斯拉 FSD 在中国落地",
+   "link": "https://sspai.com/post/120108",
+   "summary": "特斯拉 FSD 在中国落地 黄仁勋在美国国会受到严厉质询 税务总局明确个人折价出售闲置物品无需缴纳个税 美国国家安全局考虑限制 AI 密码学研究 因应潜在安全风险，Chrome 宣布弃用 ECDSA P-256 证书 《咬文嚼字》发布 2026 年十大流行语 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+   "published": "2026-12-07T07:28:19+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+   "link": "https://sspai.com/post/119998",
+   "summary": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。 查看全文",
+   "published": "2026-12-04T08:30:36+08:00"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Coding agents aren't the bottleneck. What they run is",
+   "link": "https://paolino.me/takt/",
+   "summary": "",
+   "published": "2026-12-07T09:18:34Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Double-Charge Bench – Do AI agents double-wire $25K on 500s?",
+   "link": "https://github.com/digbijoylabs/double-charge-bench",
+   "summary": "",
+   "published": "2026-12-07T09:15:59Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Apple could build an App Store for AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "summary": "",
+   "published": "2026-12-07T09:15:02Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Epic's EAC2 v2 seems fairly easily bypassable",
+   "link": "https://codon.org.uk/~mjg59/blog/p/epics-eac2-v2-seems-fairly-easily-bypassable/",
+   "summary": "",
+   "published": "2026-12-07T09:08:07Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "El Salvador military intervention in Haiti [video]",
+   "link": "https://www.youtube.com/watch?v=Wt1upLNFeDg",
+   "summary": "",
+   "published": "2026-12-07T09:06:15Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Guardians of the Token – save Claude Code tokens, keep secrets local",
+   "link": "https://github.com/tonylee2016/guardians_of_the_token",
+   "summary": "",
+   "published": "2026-12-07T08:57:29Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Reduce agent cost without affecting perfermance using typesafe's Jev",
+   "link": "https://contextwaise.com",
+   "summary": "",
+   "published": "2026-12-07T08:46:54Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Eavesdropping on the NSA – What Are They Telling the AI Labs?",
+   "link": "https://www.oblomovka.com/wp/2026/12/06/eavesdropping-on-the-nsa-what-are-they-telling-the-ai-labs/",
+   "summary": "",
+   "published": "2026-12-07T08:45:33Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Opami Protect, a model that hides private data before an AI reads it",
+   "link": "https://www.opami.ai/",
+   "summary": "",
+   "published": "2026-12-07T08:44:18Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "A thumb-sized interface(M5StickS3) for GPT-Live and OpenAI Dots",
+   "link": "https://morethanamachine.com/posts/stickydot-m5sticks3-gpt-live/",
+   "summary": "",
+   "published": "2026-12-07T08:31:39Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+   "link": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+   "summary": "",
+   "published": "2026-12-07T08:28:33Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "I Built a Blender for LLMs",
+   "link": "https://ingresslabs.net/blog/prefab-or-cathedral",
+   "summary": "",
+   "published": "2026-12-07T08:26:01Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: Is Claude Simply Better?",
+   "link": "https://news.ycombinator.com/item?id=50792586",
+   "summary": "",
+   "published": "2026-12-07T08:13:14Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Four rival AIs cross-examined each other on AI safety (full transcripts)",
+   "link": "https://cheyx.net/research/ai-safety-panel/",
+   "summary": "",
+   "published": "2026-12-07T08:07:54Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Netflix Sees Inside GenAI Requests",
+   "link": "https://netflixtechblog.medium.com/how-netflix-sees-inside-genai-requests-09a835d6335a",
+   "summary": "",
+   "published": "2026-12-07T08:04:57Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Thailand probes \"guaranteed entry\" airport brokers",
+   "link": "https://www.nationthailand.com/news/general/40067752",
+   "summary": "",
+   "published": "2026-12-07T07:56:51Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "The History of WAI-ARIA",
+   "link": "https://vale.rocks/posts/aria-history",
+   "summary": "",
+   "published": "2026-12-07T07:45:19Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Greg Brockman: OpenAI's leader-in-waiting",
+   "link": "https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8",
+   "summary": "",
+   "published": "2026-12-07T07:29:00Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "The Nvidia Trainwreck",
+   "link": "https://www.youtube.com/watch?v=e0gg-QU7tTo",
+   "summary": "",
+   "published": "2026-12-07T07:28:53Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "All Portkey.ai Free Dev Plans were just deactivated without warning",
+   "link": "https://portkey.ai/",
+   "summary": "",
+   "published": "2026-12-07T07:28:38Z"
+  }
+ ],
+ "total": 43
+}
