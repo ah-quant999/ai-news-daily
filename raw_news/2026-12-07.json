@@ -1,0 +1,304 @@
+{
+ "generated_at": "2026-12-08T19:41:17.743639+08:00",
+ "window": [
+  "2026-12-07T00:00:00+08:00",
+  "2026-12-08T00:00:00+08:00"
+ ],
+ "items": [
+  {
+   "source": "量子位",
+   "title": "倒计时1天！明天一起MEET2027！",
+   "link": "https://www.qbitai.com/2026/12/515992.html",
+   "summary": "就在明天，不见不散！",
+   "published": "2026-12-08T18:33:26+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+   "link": "https://www.qbitai.com/2026/12/515980.html",
+   "summary": "守护从终端到边缘的核心数据资产",
+   "published": "2026-12-08T16:12:21+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+   "link": "https://www.qbitai.com/2026/12/515954.html",
+   "summary": "87美元搓出复杂3D大作",
+   "published": "2026-12-08T13:59:40+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+   "link": "https://www.qbitai.com/2026/12/515936.html",
+   "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+   "published": "2026-12-08T10:58:28+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+   "link": "https://www.qbitai.com/2026/12/515917.html",
+   "summary": "45秒直出、70个全模态参考",
+   "published": "2026-12-08T10:51:50+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+   "link": "https://www.qbitai.com/2026/12/515914.html",
+   "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+   "published": "2026-12-08T10:50:12+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+   "link": "https://www.qbitai.com/2026/12/515904.html",
+   "summary": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
+   "published": "2026-12-08T10:39:47+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
+   "link": "https://www.qbitai.com/2026/12/515899.html",
+   "summary": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长",
+   "published": "2026-12-08T10:34:04+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+   "link": "https://www.qbitai.com/2026/12/515891.html",
+   "summary": "做出“影像云平台+大模型”长期运营新模式",
+   "published": "2026-12-08T09:01:02+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
+   "link": "https://www.qbitai.com/2026/12/515883.html",
+   "summary": "MiniMax M4还在发力",
+   "published": "2026-12-08T08:50:07+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+   "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+   "published": "2026-12-07T23:47:33+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+   "published": "2026-12-07T22:09:15+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Cohere updates its open source transcription model, launches a nano version",
+   "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+   "published": "2026-12-07T22:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+   "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+   "published": "2026-12-07T21:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+   "published": "2026-12-07T05:42:49+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
+   "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+   "summary": "This was probably inevitable.",
+   "published": "2026-12-07T05:03:40+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+   "published": "2026-12-07T04:29:22+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
+   "published": "2026-12-07T00:32:36+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+   "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+   "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+   "published": "2026-12-07T22:27:44+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
+   "link": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
+   "summary": "“You always gotta make a choice, Miles, or the choice will make you.”",
+   "published": "2026-12-07T20:18:49+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+   "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+   "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+   "published": "2026-12-07T01:29:12+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "派早报：特斯拉 FSD 在中国落地",
+   "link": "https://sspai.com/post/120108",
+   "summary": "特斯拉 FSD 在中国落地 黄仁勋在美国国会受到严厉质询 税务总局明确个人折价出售闲置物品无需缴纳个税 美国国家安全局考虑限制 AI 密码学研究 因应潜在安全风险，Chrome 宣布弃用 ECDSA P-256 证书 《咬文嚼字》发布 2026 年十大流行语 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+   "published": "2026-12-07T07:28:19+08:00"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Age Restrictions for AI",
+   "link": "https://www.rand.org/pubs/commentary/2026/12/when-ai-does-the-homework-students-lose-the-skills.html",
+   "summary": "",
+   "published": "2026-12-08T11:38:39Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "A global map of Rents, updated daily",
+   "link": "https://seek.rent",
+   "summary": "",
+   "published": "2026-12-08T11:35:42Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "The U.S. economy is running hot, and it's not all due to AI",
+   "link": "https://fortune.com/2026/12/07/us-economic-growth-gdp-drivers-ai-buildout-federal-budget-deficit-mediare-social-security/",
+   "summary": "",
+   "published": "2026-12-08T11:32:36Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AlphaWorlds – Simulated markets for testing quant research agents",
+   "link": "https://github.com/JiangZhihao123/alphaworlds",
+   "summary": "",
+   "published": "2026-12-08T11:27:36Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Analysis of migrating CSS using AI",
+   "link": "https://garden.bradwoods.io/notes/ai/css-migration-using-ai",
+   "summary": "",
+   "published": "2026-12-08T11:18:17Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Nvidia Board Asked If Top Lawyer Would Resign When CEO Came Back",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back",
+   "summary": "",
+   "published": "2026-12-08T11:13:08Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Zero-plaintext user-mode RAM crypto (4 GB/s) and 73x Windows VRAM spill rescue",
+   "link": "https://github.com/DesignByH/MT-IAMC-VFlow-UMA-study",
+   "summary": "",
+   "published": "2026-12-08T11:09:24Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Would you check this website daily, weekly or once?",
+   "link": "https://www.mostbased.space/",
+   "summary": "",
+   "published": "2026-12-08T11:08:30Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Judge Halts Further Release of Usaid Files",
+   "link": "https://reclaimthenet.org/judge-halts-further-release-of-usaid-files",
+   "summary": "",
+   "published": "2026-12-08T11:02:32Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Given 16 H100 GPUs for 24 hours, can agents pre-train LLMs from scratch?",
+   "link": "https://pretrainbench.org/",
+   "summary": "",
+   "published": "2026-12-08T10:54:31Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "France's first electronic instrument library to open in Saint-Denis",
+   "link": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
+   "summary": "",
+   "published": "2026-12-08T10:53:37Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI Innovation: US vs. EU",
+   "link": "https://techstackups.com/articles/ai-innovation-us-vs-eu/",
+   "summary": "",
+   "published": "2026-12-08T10:50:52Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Creative Agentic Computing – Issue 4",
+   "link": "https://codefarmer.com/magazine/issues/004/",
+   "summary": "",
+   "published": "2026-12-08T10:43:34Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Agent Migrations with AST-Grep",
+   "link": "https://justin.poehnelt.com/posts/ai-engineer-talk-ast-grep-agent-migrations/",
+   "summary": "",
+   "published": "2026-12-08T10:41:20Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Clipping AI – Turn long videos into shorts without cutting mid-sentence",
+   "link": "https://clipping-ai.com",
+   "summary": "",
+   "published": "2026-12-08T10:38:17Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "New York Times sues Elon Musk's AI company for copyright infringement",
+   "link": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+   "summary": "",
+   "published": "2026-12-08T10:36:41Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Governance Kit – Open-source EU AI Act skills for any AI assistant",
+   "link": "https://github.com/MartinZ17/governance-kit",
+   "summary": "",
+   "published": "2026-12-08T10:33:59Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: StackX – Local CLI to audit, fix, and sync AI coding configs",
+   "link": "https://github.com/nisarg1212/StackX",
+   "summary": "",
+   "published": "2026-12-08T10:33:52Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Hyperbox, ultra-fast email and calendar client for the modern human",
+   "link": "https://hyperbox.email/",
+   "summary": "",
+   "published": "2026-12-08T10:12:18Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Usaid Files: Structured Data",
+   "link": "https://github.com/kevinnbass/usaid-files-data",
+   "summary": "",
+   "published": "2026-12-08T10:08:51Z"
+  }
+ ],
+ "total": 42
+}

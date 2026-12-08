@@ -1,37 +1,37 @@
-# 2026-12-06 AI 资讯日报（降级·标题清单版）
+# 2026-12-07 AI 资讯日报（降级·标题清单版）
 
 > 模型总结不可用：未配置 OPENROUTER_API_KEY。以下为原始条目，仅供参考。
 
-- **评测，正在成为端侧AI的“最后一公里”**（量子位）
-- **无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化**（量子位）
-- **就在周三！MEET2027就要来了！**（量子位）
-- **中国电信的285B大模型正式发布！我们一口气测了7个场景**（量子位）
-- **离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…**（量子位）
-- **百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利**（量子位）
-- **从looped到回环：脸谱心智发布回环模型基准LoopBench**（量子位）
-- **用不完的Token别浪费！现在可以拿去攻克世纪数学难题了**（量子位）
-- **从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地**（量子位）
-- **MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness**（量子位）
-- **OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’**（TechCrunch AI）
-- **YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts**（TechCrunch AI）
-- **Jensen Huang does not recall**（TechCrunch AI）
+- **倒计时1天！明天一起MEET2027！**（量子位）
+- **芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件**（量子位）
+- **GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了**（量子位）
+- **当算力狂奔，谁来调度数据中心的”算电热冷”？**（量子位）
+- **阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发**（量子位）
+- **OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座**（量子位）
+- **比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局**（量子位）
+- **比亚迪11月销量超50万辆创新高 连续7个月同比增长**（量子位）
+- **1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank**（量子位）
+- **KV Cache成本狂降99.4%！MiniMax源神启动**（量子位）
+- **OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations**（TechCrunch AI）
+- **Tesla, SpaceX call off merger over disagreements on valuation**（TechCrunch AI）
+- **Cohere updates its open source transcription model, launches a nano version**（TechCrunch AI）
+- **QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety**（TechCrunch AI）
+- **Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation**（TechCrunch AI）
+- **‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing**（TechCrunch AI）
+- **Attorney General Todd Blanche doesn’t think Nvidia committed any crimes**（TechCrunch AI）
+- **Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’**（TechCrunch AI）
+- **Tidal is getting rid of 29 million AI songs nobody asked for**（Ars Technica）
+- **It's been a long wait, but here's the Beyond the Spider-Verse trailer**（Ars Technica）
 - **Prime Video drops Vought Rising trailer at CCXP Brazil**（Ars Technica）
-- **Steam's canceled Next Fest leaves indie developers scrambling to survive**（Ars Technica）
-- **California to chatbot-weary customers: Starting in 2027, you can demand a human agent**（Ars Technica）
-- **“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing**（Ars Technica）
-- **Ars Live: How to make sure AI benefits society**（Ars Technica）
-- **The European Space Agency is seeking its own human spaceflight program**（Ars Technica）
-- **Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive**（Ars Technica）
-- **Amazon tightens safety rules after AI toys teach kids about knives and sex**（Ars Technica）
 - **派早报：特斯拉 FSD 在中国落地**（少数派）
-- **派早报：微信适配液态玻璃和 iPhone Duo 等**（少数派）
-- **Coding agents aren't the bottleneck. What they run is**（Hacker News）
-- **Show HN: Double-Charge Bench – Do AI agents double-wire $25K on 500s?**（Hacker News）
-- **Apple could build an App Store for AI agents**（Hacker News）
-- **Epic's EAC2 v2 seems fairly easily bypassable**（Hacker News）
-- **El Salvador military intervention in Haiti [video]**（Hacker News）
-- **Show HN: Guardians of the Token – save Claude Code tokens, keep secrets local**（Hacker News）
-- **Show HN: Reduce agent cost without affecting perfermance using typesafe's Jev**（Hacker News）
+- **Age Restrictions for AI**（Hacker News）
+- **A global map of Rents, updated daily**（Hacker News）
+- **The U.S. economy is running hot, and it's not all due to AI**（Hacker News）
+- **AlphaWorlds – Simulated markets for testing quant research agents**（Hacker News）
+- **Analysis of migrating CSS using AI**（Hacker News）
+- **Nvidia Board Asked If Top Lawyer Would Resign When CEO Came Back**（Hacker News）
+- **Zero-plaintext user-mode RAM crypto (4 GB/s) and 73x Windows VRAM spill rescue**（Hacker News）
+- **Would you check this website daily, weekly or once?**（Hacker News）
 
 ---
-*生成：GitHub Actions + 免费模型 degraded · 条目数 43 · 零积分*
+*生成：GitHub Actions + 免费模型 degraded · 条目数 42 · 零积分*
