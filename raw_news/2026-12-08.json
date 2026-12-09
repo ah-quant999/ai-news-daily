@@ -1,0 +1,346 @@
+{
+ "generated_at": "2026-12-09T20:23:47.556542+08:00",
+ "window": [
+  "2026-12-08T00:00:00+08:00",
+  "2026-12-09T00:00:00+08:00"
+ ],
+ "items": [
+  {
+   "source": "量子位",
+   "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+   "link": "https://www.qbitai.com/2026/12/516191.html",
+   "summary": "技术闭环始终取决于核心业务场景。",
+   "published": "2026-12-09T18:24:25+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+   "link": "https://www.qbitai.com/2026/12/516185.html",
+   "summary": "构建智能的前沿，以及用智能去构建的前沿",
+   "published": "2026-12-09T18:02:40+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+   "link": "https://www.qbitai.com/2026/12/516163.html",
+   "summary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
+   "published": "2026-12-09T17:56:30+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+   "link": "https://www.qbitai.com/2026/12/516148.html",
+   "summary": "全球大模型代码能力强弱分化明显",
+   "published": "2026-12-09T17:03:07+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+   "link": "https://www.qbitai.com/2026/12/516144.html",
+   "summary": "代码能力专项TOP10 国模仅剩MiniMax M4",
+   "published": "2026-12-09T16:49:09+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+   "link": "https://www.qbitai.com/2026/12/516116.html",
+   "summary": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
+   "published": "2026-12-09T16:26:20+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+   "link": "https://www.qbitai.com/2026/12/516096.html",
+   "summary": "MEET2027智能未来大会",
+   "published": "2026-12-09T14:37:56+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "千问创作上线HappyWan，首次生成限时免费",
+   "link": "https://www.qbitai.com/2026/12/516091.html",
+   "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
+   "published": "2026-12-09T10:36:50+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+   "link": "https://www.qbitai.com/2026/12/516051.html",
+   "summary": "把中国智算实战经验带向全球",
+   "published": "2026-12-08T23:42:49+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+   "link": "https://www.qbitai.com/2026/12/516032.html",
+   "summary": "站到人与AI第一次交换意图的入口",
+   "published": "2026-12-08T23:31:18+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Nvidia keeps finding out about chip diversion from journalists",
+   "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+   "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+   "published": "2026-12-08T23:47:40+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Roblox brings its AI game-creation tool Build to the US",
+   "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "summary": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
+   "published": "2026-12-08T23:41:08+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+   "published": "2026-12-08T23:01:22+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
+   "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+   "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+   "published": "2026-12-08T22:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+   "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+   "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+   "published": "2026-12-08T19:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
+   "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+   "published": "2026-12-08T07:21:34+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+   "published": "2026-12-08T05:23:35+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Suno wants to redefine what counts as AI-generated music with new label",
+   "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+   "published": "2026-12-08T04:00:00+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+   "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+   "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+   "published": "2026-12-09T03:53:50+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+   "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+   "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+   "published": "2026-12-09T03:44:47+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+   "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+   "summary": "NYT wants all Grok models trained on its articles destroyed.",
+   "published": "2026-12-09T03:22:29+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+   "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+   "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+   "published": "2026-12-09T01:53:05+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+   "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/",
+   "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
+   "published": "2026-12-09T01:23:27+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+   "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+   "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+   "published": "2026-12-09T01:14:00+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
+   "link": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
+   "summary": "Map of a supervolcano's plumbing spots fresh magma remains of past eruptions.",
+   "published": "2026-12-09T00:52:35+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "The EV market isn't getting a fair shake in America",
+   "link": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
+   "summary": "Shifting policies and shrinking choices make it harder to measure Americans' EV demand.",
+   "published": "2026-12-08T23:00:12+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+   "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+   "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+   "published": "2026-12-08T22:30:39+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+   "link": "https://sspai.com/post/120249",
+   "summary": "北京试点智驾专属车险，魅族发布魅蓝 30 等。 查看全文",
+   "published": "2026-12-09T08:30:59+08:00"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Automating a Korean lawmaker's office: 1,049 graduation videos, not AI-generated",
+   "link": "https://dongtanman.kr/en/blog/graduation-chuk",
+   "summary": "",
+   "published": "2026-12-09T12:22:37Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Unhobbling agent harnesses – Common anti-patterns to avoid",
+   "link": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+   "summary": "",
+   "published": "2026-12-09T12:17:13Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Why Enterprise AI Projects Struggle to Move from Pilot to Production?",
+   "link": "https://saxon.ai/ai-accelerator/forward-deployed-engineering-services/",
+   "summary": "",
+   "published": "2026-12-09T12:16:31Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "LLMs are driving Lisp OS experimentation",
+   "link": "https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291",
+   "summary": "",
+   "published": "2026-12-09T12:07:10Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Reflection Robotics' New Model Aims to One-Shot Electronics Manufacturing",
+   "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+   "summary": "",
+   "published": "2026-12-09T12:00:20Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: SitPretty – Slouch alerts from your AirPods, with on-device learning",
+   "link": "https://sitpretty.app",
+   "summary": "",
+   "published": "2026-12-09T11:45:52Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Uber runs on AI agents, end to end: about 40 sources in one place",
+   "link": "https://vortner.de/blog/how-uber-runs-on-ai-agents",
+   "summary": "",
+   "published": "2026-12-09T11:42:41Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Update-aware reasoning in an internal OpenAI model",
+   "link": "https://openai.com/safety-alignment/update-aware-reasoning/",
+   "summary": "",
+   "published": "2026-12-09T11:37:25Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Veyl – A 10MB Go secrets proxy and Telegram firewall for AI agents",
+   "link": "https://github.com/MrAdrean/Veyl",
+   "summary": "",
+   "published": "2026-12-09T11:36:55Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: How would you verify a developer's skills in the age of AI?",
+   "link": "https://news.ycombinator.com/item?id=50821360",
+   "summary": "",
+   "published": "2026-12-09T11:35:32Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "A theory for reliability and scaling in LLMs",
+   "link": "https://shubhobm.github.io/blog/limits_of_llms.html",
+   "summary": "",
+   "published": "2026-12-09T11:33:44Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "After Capitalism: Exploring and Simulating a Post-AI Economic System",
+   "link": "https://asubedi.com.np/blog/sovereign-equity-after-capitalism/",
+   "summary": "",
+   "published": "2026-12-09T11:32:39Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: I reduced my LLM API bills by 18%",
+   "link": "https://contextwaise.com",
+   "summary": "",
+   "published": "2026-12-09T11:24:36Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: Do people still approve each agent action or enable auto by default?",
+   "link": "https://news.ycombinator.com/item?id=50821254",
+   "summary": "",
+   "published": "2026-12-09T11:22:05Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Benchmarking Amazon Ergo and Kimi K3.1 Pro for Code Review",
+   "link": "https://kodus.io/en/amazon-ergo-vs-kimi/",
+   "summary": "",
+   "published": "2026-12-09T11:21:50Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Self-hosting email is easier",
+   "link": "https://idiallo.com/blog/self-hosting-email-is-easier-than-ever",
+   "summary": "",
+   "published": "2026-12-09T11:18:20Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI Revisits 'A Journal of the Plague Year'",
+   "link": "https://www.unite.ai/ai-revisits-a-journal-of-the-plague-year/",
+   "summary": "",
+   "published": "2026-12-09T11:09:36Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Build vs. buy the web data layer for your AI agent",
+   "link": "https://blog.apify.com/build-vs-buy-web-scraping/",
+   "summary": "",
+   "published": "2026-12-09T11:07:59Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Small MoE LM from scratch on one 12 GB GPU, preregistered experiments",
+   "link": "https://github.com/muratdakratos54-crypto/Odis",
+   "summary": "",
+   "published": "2026-12-09T11:05:41Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Where can you still get a harsh elite training job?",
+   "link": "https://www.atvbt.com/harsh-elite-training/",
+   "summary": "",
+   "published": "2026-12-09T11:05:30Z"
+  }
+ ],
+ "total": 48
+}

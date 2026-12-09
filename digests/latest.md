@@ -1,37 +1,37 @@
-# 2026-12-07 AI 资讯日报（降级·标题清单版）
+# 2026-12-08 AI 资讯日报（降级·标题清单版）
 
 > 模型总结不可用：未配置 OPENROUTER_API_KEY。以下为原始条目，仅供参考。
 
-- **倒计时1天！明天一起MEET2027！**（量子位）
-- **芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件**（量子位）
-- **GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了**（量子位）
-- **当算力狂奔，谁来调度数据中心的”算电热冷”？**（量子位）
-- **阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发**（量子位）
-- **OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座**（量子位）
-- **比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局**（量子位）
-- **比亚迪11月销量超50万辆创新高 连续7个月同比增长**（量子位）
-- **1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank**（量子位）
-- **KV Cache成本狂降99.4%！MiniMax源神启动**（量子位）
-- **OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations**（TechCrunch AI）
-- **Tesla, SpaceX call off merger over disagreements on valuation**（TechCrunch AI）
-- **Cohere updates its open source transcription model, launches a nano version**（TechCrunch AI）
-- **QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety**（TechCrunch AI）
-- **Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation**（TechCrunch AI）
-- **‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing**（TechCrunch AI）
-- **Attorney General Todd Blanche doesn’t think Nvidia committed any crimes**（TechCrunch AI）
-- **Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’**（TechCrunch AI）
-- **Tidal is getting rid of 29 million AI songs nobody asked for**（Ars Technica）
-- **It's been a long wait, but here's the Beyond the Spider-Verse trailer**（Ars Technica）
-- **Prime Video drops Vought Rising trailer at CCXP Brazil**（Ars Technica）
-- **派早报：特斯拉 FSD 在中国落地**（少数派）
-- **Age Restrictions for AI**（Hacker News）
-- **A global map of Rents, updated daily**（Hacker News）
-- **The U.S. economy is running hot, and it's not all due to AI**（Hacker News）
-- **AlphaWorlds – Simulated markets for testing quant research agents**（Hacker News）
-- **Analysis of migrating CSS using AI**（Hacker News）
-- **Nvidia Board Asked If Top Lawyer Would Resign When CEO Came Back**（Hacker News）
-- **Zero-plaintext user-mode RAM crypto (4 GB/s) and 73x Windows VRAM spill rescue**（Hacker News）
-- **Would you check this website daily, weekly or once?**（Hacker News）
+- **AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027**（量子位）
+- **暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体**（量子位）
+- **浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕**（量子位）
+- **信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内**（量子位）
+- **中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”**（量子位）
+- **昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio**（量子位）
+- **这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了**（量子位）
+- **千问创作上线HappyWan，首次生成限时免费**（量子位）
+- **全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜**（量子位）
+- **打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版**（量子位）
+- **Nvidia keeps finding out about chip diversion from journalists**（TechCrunch AI）
+- **Roblox brings its AI game-creation tool Build to the US**（TechCrunch AI）
+- **The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work**（TechCrunch AI）
+- **Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M**（TechCrunch AI）
+- **Inco AI wants to speed up AI inference using, you guessed it, AI agents**（TechCrunch AI）
+- **Instinct and DoorDash team up for agent-led deliveries**（TechCrunch AI）
+- **Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up**（TechCrunch AI）
+- **Suno wants to redefine what counts as AI-generated music with new label**（TechCrunch AI）
+- **Amazon rolls out delivery robots again for deliveries to Texas customers**（Ars Technica）
+- **Microsoft president says AI models converse using "language" humans don't understand**（Ars Technica）
+- **New York Times sues SpaceX to stop Grok from stealing news in real time**（Ars Technica）
+- **Car prices to tick up as AI data centers gobble up chips needed by automakers**（Ars Technica）
+- **Reminder: Donate to win swag in our annual Charity Drive sweepstakes**（Ars Technica）
+- **Google unveils Nano Banana 3 image model supporting transparency and layers**（Ars Technica）
+- **Toba supervolcano has fuel for eruptions, but not as big as its past ones**（Ars Technica）
+- **The EV market isn't getting a fair shake in America**（Ars Technica）
+- **Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern**（Ars Technica）
+- **派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等**（少数派）
+- **Automating a Korean lawmaker's office: 1,049 graduation videos, not AI-generated**（Hacker News）
+- **Unhobbling agent harnesses – Common anti-patterns to avoid**（Hacker News）
 
 ---
-*生成：GitHub Actions + 免费模型 degraded · 条目数 42 · 零积分*
+*生成：GitHub Actions + 免费模型 degraded · 条目数 45 · 零积分*
