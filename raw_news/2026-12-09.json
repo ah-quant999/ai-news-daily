@@ -1,0 +1,290 @@
+{
+ "generated_at": "2026-12-10T23:06:23.916513+08:00",
+ "window": [
+  "2026-12-09T00:00:00+08:00",
+  "2026-12-10T00:00:00+08:00"
+ ],
+ "items": [
+  {
+   "source": "量子位",
+   "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+   "link": "https://www.qbitai.com/2026/12/516225.html",
+   "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
+   "published": "2026-12-09T23:49:30+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+   "link": "https://www.qbitai.com/2026/12/516214.html",
+   "summary": "白菜价满血MiniMax H3",
+   "published": "2026-12-09T23:22:15+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+   "link": "https://www.qbitai.com/2026/12/516191.html",
+   "summary": "技术闭环始终取决于核心业务场景。",
+   "published": "2026-12-09T18:24:25+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+   "link": "https://www.qbitai.com/2026/12/516185.html",
+   "summary": "构建智能的前沿，以及用智能去构建的前沿",
+   "published": "2026-12-09T18:02:40+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+   "link": "https://www.qbitai.com/2026/12/516163.html",
+   "summary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
+   "published": "2026-12-09T17:56:30+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+   "link": "https://www.qbitai.com/2026/12/516148.html",
+   "summary": "全球大模型代码能力强弱分化明显",
+   "published": "2026-12-09T17:03:07+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+   "link": "https://www.qbitai.com/2026/12/516144.html",
+   "summary": "代码能力专项TOP10 国模仅剩MiniMax M4",
+   "published": "2026-12-09T16:49:09+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+   "link": "https://www.qbitai.com/2026/12/516116.html",
+   "summary": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
+   "published": "2026-12-09T16:26:20+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+   "link": "https://www.qbitai.com/2026/12/516096.html",
+   "summary": "MEET2027智能未来大会",
+   "published": "2026-12-09T14:37:56+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "千问创作上线HappyWan，首次生成限时免费",
+   "link": "https://www.qbitai.com/2026/12/516091.html",
+   "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
+   "published": "2026-12-09T10:36:50+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+   "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+   "published": "2026-12-09T23:25:26+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "summary": "Google has launched its own breed of cute little AI helpers.",
+   "published": "2026-12-09T22:30:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
+   "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+   "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+   "published": "2026-12-09T22:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+   "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+   "summary": "It&#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. &#8220;We ",
+   "published": "2026-12-09T20:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+   "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+   "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+   "published": "2026-12-09T07:54:44+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
+   "link": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
+   "summary": "Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket.",
+   "published": "2026-12-09T22:58:49+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+   "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+   "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+   "published": "2026-12-09T03:53:50+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+   "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+   "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+   "published": "2026-12-09T03:44:47+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+   "link": "https://sspai.com/post/120288",
+   "summary": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。 查看全文",
+   "published": "2026-12-10T08:15:46+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+   "link": "https://sspai.com/post/120249",
+   "summary": "北京试点智驾专属车险，魅族发布魅蓝 30 等。 查看全文",
+   "published": "2026-12-09T08:30:59+08:00"
+  },
+  {
+   "source": "Hacker News",
+   "title": "The AI Elite Is Preparing for Eternal Life, While Writing Off Yours",
+   "link": "https://www.motherjones.com/politics/2026/12/ai-musk-thiel-andreessen-accelerationism-posthumanism/",
+   "summary": "",
+   "published": "2026-12-10T15:04:25Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Idea Machine: an antidote to LLM fixation",
+   "link": "https://smus.com/idea-machine/",
+   "summary": "",
+   "published": "2026-12-10T15:04:07Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Investigators Say Airbus Jet Switches Could Trigger Engine Shutdowns",
+   "link": "https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html",
+   "summary": "",
+   "published": "2026-12-10T15:03:20Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
+   "link": "https://whyileftgoogle.ai/",
+   "summary": "",
+   "published": "2026-12-10T14:57:43Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "I'm ARCADE – play a daily puzzle, make the top, promote your project",
+   "link": "https://imarcade.com/",
+   "summary": "",
+   "published": "2026-12-10T14:57:43Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "I trained on an 8GB laptop GPU MiniChessFormer-2D",
+   "link": "https://github.com/micheleprogetto1-commits/minichess-22m",
+   "summary": "",
+   "published": "2026-12-10T14:56:59Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "An AI Model of the Human Brain",
+   "link": "https://aidemos.atmeta.com/tribev2",
+   "summary": "",
+   "published": "2026-12-10T14:47:28Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Data of 1.7M passengers stolen in Singapore Changi airport hack",
+   "link": "https://www.bbc.com/news/articles/cmde1j27l2r8o",
+   "summary": "",
+   "published": "2026-12-10T14:46:58Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Working around coding agent bias to write regexes",
+   "link": "https://sanghavineil.substack.com/p/agent-biases",
+   "summary": "",
+   "published": "2026-12-10T14:44:00Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Express‑Live: Video Agents That Talk, Listen and Watch in Real Time",
+   "link": "https://synthesiaresearch.github.io/express-live/",
+   "summary": "",
+   "published": "2026-12-10T14:40:54Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Fusion – a local-first agent app for your own local models",
+   "link": "https://github.com/MntDew1031/fusion",
+   "summary": "",
+   "published": "2026-12-10T14:37:03Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ringleader: Run, Track, and Share Your AI Coding Agents in One App",
+   "link": "https://ringleader.dev/blog/introducing-ringleader/",
+   "summary": "",
+   "published": "2026-12-10T14:37:02Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "What every Agent Harness is missing",
+   "link": "https://glass.ramp.com/news/what-every-agent-harness-is-missing",
+   "summary": "",
+   "published": "2026-12-10T14:34:55Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Webrail – AI agents browsing without a browser (direct HTTP)",
+   "link": "https://webrail.dev/",
+   "summary": "",
+   "published": "2026-12-10T14:33:36Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI attacks hit at least 17 states' unemployment systems, 7 take portals offline",
+   "link": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e?link_source=ta_bluesky_link&taid=6b19fdf1c231e3000155de0e&utm_campaign=trueanthem&utm_medium=social&utm_source=bluesky",
+   "summary": "",
+   "published": "2026-12-10T14:33:06Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Skillc – Pure-Rust trace-JIT compiler for MCP tool chains to WASM",
+   "link": "https://github.com/bleedZzzz/skillc",
+   "summary": "",
+   "published": "2026-12-10T14:32:22Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: TryHousePaint – try real paint colors on a photo of your house",
+   "link": "https://tryhousepaint.com/",
+   "summary": "",
+   "published": "2026-12-10T14:32:17Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Homebutler – My homelab agent can read without asking, but not change",
+   "link": "https://github.com/Higangssh/homebutler",
+   "summary": "",
+   "published": "2026-12-10T14:29:12Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: We ended the chaos of running multiple local AI agents",
+   "link": "https://secmomo.fangcunleap.com/",
+   "summary": "",
+   "published": "2026-12-10T14:27:21Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+   "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+   "summary": "",
+   "published": "2026-12-10T14:25:32Z"
+  }
+ ],
+ "total": 40
+}
