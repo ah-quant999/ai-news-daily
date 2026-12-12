@@ -2,16 +2,16 @@
 
 > 模型总结不可用：未配置 OPENROUTER_API_KEY。以下为原始条目，仅供参考。
 
-- **21位AI一线大牛在北京分享的年度认知，已被300万人围观**（量子位）
-- **突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了**（量子位）
-- **四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2**（量子位）
-- **17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光**（量子位）
-- **OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！**（量子位）
-- **PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声**（量子位）
-- **昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟**（量子位）
-- **考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一**（量子位）
-- **国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！**（量子位）
-- **抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒**（量子位）
+- **谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的**（量子位）
+- **刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜**（量子位）
+- **MiniMax还有高手！内部模型MIM，今起向科研机构分级开放**（量子位）
+- **网易有道CEO周枫：2026 年终观察——生产力 AI 的起点**（量子位）
+- **无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地**（量子位）
+- **刚刚，OpenAI被曝解散了数学团队**（量子位）
+- **刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code**（量子位）
+- **超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场**（量子位）
+- **智己压轴旗舰33.98万开卖，后轮转向也能交给AI了**（量子位）
+- **OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027**（量子位）
 - **Jensen Huang had another bad day in Congress**（TechCrunch AI）
 - **AI agent Instinct rolls out its own app ahead of WhatsApp removal**（TechCrunch AI）
 - **Nvidia’s stock gives back its Huang bump entirely**（TechCrunch AI）
@@ -20,18 +20,18 @@
 - **Gemini in Chrome can now automatically apply saved AI skills**（TechCrunch AI）
 - **Instinct brings its AI agent to Google Messages with RCS support**（TechCrunch AI）
 - **Muse now integrates with Adobe, HubSpot, and more business platforms**（TechCrunch AI）
+- **As medical bills crush Americans, healthcare CEOs take home $4.3B: Report**（Ars Technica）
+- **Ars is looking to hire a senior AI reporter—apply if that's you!**（Ars Technica）
+- **Voyager 1 stopped communicating, so NASA tried turning it off and on again**（Ars Technica）
+- **Noise complaints soar as delivery drones reach more US cities, FAA data shows**（Ars Technica）
+- **myQ revises terms of service after seeking “irrevocable” rights to users’ footage**（Ars Technica）
 - **Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.**（Ars Technica）
 - **Polymarket sues Utah, says gambling ban violates First Amendment speech rights**（Ars Technica）
-- **Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser**（Ars Technica）
-- **Gemini Notebook upgrade promises 93% fewer hallucinations**（Ars Technica）
+- **2026 全球主流 AI 大模型实测盘点**（少数派）
 - **AI 时代，孩子还需要培养阅读能力吗？**（少数派）
 - **派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等**（少数派）
-- **Security clearances and the trouble with nationalizing AI**（Hacker News）
-- **Magenta RealTime 3: A Full-Duplex Live Accompaniment Model**（Hacker News）
-- **Ask HN: Technical Books for Learning AI?**（Hacker News）
-- **Proton Lumo Code and API: Private AI for Coding and Building**（Hacker News）
-- **Macondo: A crossword board game AI, written in Go and Zig**（Hacker News）
-- **Why Adding Rules to Agents Stops Working**（Hacker News）
+- **US and Chinese LLMs Build on Each Other**（Hacker News）
+- **Speeding Up AI Text-to-Speech Generation by 50%**（Hacker News）
 
 ---
-*生成：GitHub Actions + 免费模型 degraded · 条目数 44 · 零积分*
+*生成：GitHub Actions + 免费模型 degraded · 条目数 45 · 零积分*
