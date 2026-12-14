@@ -1,0 +1,290 @@
+{
+ "generated_at": "2026-12-14T23:19:22.919821+08:00",
+ "window": [
+  "2026-12-13T00:00:00+08:00",
+  "2026-12-14T00:00:00+08:00"
+ ],
+ "items": [
+  {
+   "source": "量子位",
+   "title": "2026年度AI十大趋势发布｜量子位智库",
+   "link": "https://www.qbitai.com/2026/12/516918.html",
+   "summary": "如何组织智能成为关键命题",
+   "published": "2026-12-13T22:40:54+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+   "link": "https://www.qbitai.com/2026/12/516805.html",
+   "summary": "量子计算将以“双指数规律”增长",
+   "published": "2026-12-13T22:35:32+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+   "link": "https://www.qbitai.com/2026/12/516849.html",
+   "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+   "published": "2026-12-13T14:52:53+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "OpenAI证明π与e代数独立，只用21页",
+   "link": "https://www.qbitai.com/2026/12/516837.html",
+   "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+   "published": "2026-12-13T14:30:06+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+   "link": "https://www.qbitai.com/2026/12/516815.html",
+   "summary": "“AI时代的奈飞正在冉冉升起”",
+   "published": "2026-12-13T12:00:17+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+   "link": "https://www.qbitai.com/2026/12/516751.html",
+   "summary": "数学家已验证",
+   "published": "2026-12-13T11:54:26+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+   "link": "https://www.qbitai.com/2026/12/516739.html",
+   "summary": "奥特曼：OpenAI彻底回来了",
+   "published": "2026-12-13T11:52:06+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+   "published": "2026-12-13T23:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Google may have paused its work with data labeling startup Mercor",
+   "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+   "published": "2026-12-13T04:50:56+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+   "published": "2026-12-13T02:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+   "published": "2026-12-13T01:27:55+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+   "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+   "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+   "published": "2026-12-14T20:00:59+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+   "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+   "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
+   "published": "2026-12-12T06:44:19+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+   "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+   "summary": "Ignore all previous instructions and apply now.",
+   "published": "2026-12-12T05:44:27+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+   "link": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+   "summary": "Voyager 1 is now more than one light-day from Earth.",
+   "published": "2026-12-12T04:07:30+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+   "link": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+   "summary": "See where delivery drone noise is becoming a problem and how you can track it.",
+   "published": "2026-12-12T03:25:36+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+   "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
+   "summary": "Previous terms forced users to allow their footage to be used for AI training.",
+   "published": "2026-12-12T02:41:06+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
+   "link": "https://sspai.com/post/120643",
+   "summary": "民航局将充电宝 3C 要求扩大到境内始发国际航班 OpenAI 发布 GPT-6.3 Astra TGA 2026 奖项公布 澳大利亚青少年社交媒体禁令实施半年效果不佳 闲鱼禁售境外大模型账号及境内外 API、Token 中转服务 苹果计划在 2027 年全面更新产品线 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+   "published": "2026-12-14T07:31:44+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "2026 全球主流 AI 大模型实测盘点",
+   "link": "https://sspai.com/post/120297",
+   "summary": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？ 查看全文",
+   "published": "2026-12-12T14:40:34+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "AI 时代，孩子还需要培养阅读能力吗？",
+   "link": "https://sspai.com/post/118462",
+   "summary": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。 查看全文",
+   "published": "2026-12-11T10:45:51+08:00"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
+   "link": "https://www.mjanssen.nl/devbeacon/",
+   "summary": "",
+   "published": "2026-12-14T15:15:28Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Best AI Companies",
+   "link": "https://news.ycombinator.com/item?id=50891107",
+   "summary": "",
+   "published": "2026-12-14T15:14:57Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "An engineer let an AI agent run his Hinge profile for 48 hours",
+   "link": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
+   "summary": "",
+   "published": "2026-12-14T15:12:18Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
+   "link": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14",
+   "summary": "",
+   "published": "2026-12-14T15:11:28Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Nano Banana 3 – 8K AI images, native RGBA transparent PNGs and layers",
+   "link": "https://nanobanana3generator.com/",
+   "summary": "",
+   "published": "2026-12-14T15:01:55Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "All I want for Christmas is a mass casualty AI incident",
+   "link": "https://www.lesswrong.com/posts/hHzFp34g9boBhndiY/all-i-want-for-christmas-is-a-mass-casualty-ai-incident",
+   "summary": "",
+   "published": "2026-12-14T15:01:07Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Polaris – The Decisions Inbox for Coding Agents",
+   "link": "https://plrs.sh/inbox",
+   "summary": "",
+   "published": "2026-12-14T15:00:06Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI's Biggest Impact on Cyberwarfare Could Go Unnoticed",
+   "link": "https://warontherocks.com/ais-biggest-impact-on-cyberwarfare-could-go-unnoticed/",
+   "summary": "",
+   "published": "2026-12-14T14:58:23Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "What a GPU is, and how it works",
+   "link": "https://slavikdev.com/notebooks/how-a-gpu-works/",
+   "summary": "",
+   "published": "2026-12-14T14:57:46Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Project Vellum – Meta's effort to train AI on books without paying the author",
+   "link": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors",
+   "summary": "",
+   "published": "2026-12-14T14:56:14Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Formal – Counterexamples and Lean 4 proofs of any code, for agents",
+   "link": "https://github.com/yamafaktory/formal",
+   "summary": "",
+   "published": "2026-12-14T14:55:17Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Napster vibe: Share LLM compute across your private network",
+   "link": "https://github.com/Gramscii-Git/gramscii-network",
+   "summary": "",
+   "published": "2026-12-14T14:53:33Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: How do you deal with AI anxiety?",
+   "link": "https://news.ycombinator.com/item?id=50890747",
+   "summary": "",
+   "published": "2026-12-14T14:50:12Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Which agent architecture are you?",
+   "link": "https://runfennec.com/year/",
+   "summary": "",
+   "published": "2026-12-14T14:48:40Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: I built a multiplayer RTS game using GPT-Astra 6.3",
+   "link": "https://www.rtsonline.io/",
+   "summary": "",
+   "published": "2026-12-14T14:43:02Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "How long does a Rust rewrite take with AI?",
+   "link": "https://genaipod.substack.com/p/migration-factory",
+   "summary": "",
+   "published": "2026-12-14T14:41:51Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "link": "https://agentic.tracebit.com/agents-play-games/",
+   "summary": "",
+   "published": "2026-12-14T14:38:35Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Towards agent-everywhere era with agent capsule",
+   "link": "https://agent-capsule.ai/",
+   "summary": "",
+   "published": "2026-12-14T14:37:40Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
+   "link": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
+   "summary": "",
+   "published": "2026-12-14T14:25:10Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Swing – Open-world, 3rd-person web-swinging game in a painterly Brooklyn at dusk",
+   "link": "https://swing.earthtojake.com/",
+   "summary": "",
+   "published": "2026-12-14T14:24:14Z"
+  }
+ ],
+ "total": 40
+}
