@@ -1,0 +1,332 @@
+{
+ "generated_at": "2026-12-16T04:02:21.549918+08:00",
+ "window": [
+  "2026-12-15T00:00:00+08:00",
+  "2026-12-16T00:00:00+08:00"
+ ],
+ "items": [
+  {
+   "source": "量子位",
+   "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+   "link": "https://www.qbitai.com/2026/12/517454.html",
+   "summary": "商汤SenseNova 6.9 Flash",
+   "published": "2026-12-15T21:06:02+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+   "link": "https://www.qbitai.com/2026/12/517395.html",
+   "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+   "published": "2026-12-15T19:05:05+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "国产超节点，“旗舰”来了！",
+   "link": "https://www.qbitai.com/2026/12/517388.html",
+   "summary": "单柜192卡全互连",
+   "published": "2026-12-15T18:59:50+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+   "link": "https://www.qbitai.com/2026/12/517377.html",
+   "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
+   "published": "2026-12-15T17:41:45+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+   "link": "https://www.qbitai.com/2026/12/517350.html",
+   "summary": "",
+   "published": "2026-12-15T16:49:21+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+   "link": "https://www.qbitai.com/2026/12/517336.html",
+   "summary": "真机闭环决策迈入亚秒级",
+   "published": "2026-12-15T16:30:13+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
+   "link": "https://www.qbitai.com/2026/12/517316.html",
+   "summary": "刚官宣超亿元融资就交卷",
+   "published": "2026-12-15T15:36:40+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
+   "link": "https://www.qbitai.com/2026/12/517305.html",
+   "summary": "给出AI走出手机的新方向",
+   "published": "2026-12-15T13:58:57+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
+   "link": "https://www.qbitai.com/2026/12/517293.html",
+   "summary": "Param3DBench：面向编程智能体的参数化三维资产评测体系",
+   "published": "2026-12-15T12:17:01+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
+   "link": "https://www.qbitai.com/2026/12/517263.html",
+   "summary": "AI动作戏迈入专业影视级",
+   "published": "2026-12-15T09:58:15+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Nvidia reportedly pauses AI chip shipments to China",
+   "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+   "published": "2026-12-15T23:11:14+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+   "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+   "published": "2026-12-15T22:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+   "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+   "published": "2026-12-15T20:41:58+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Claude now lets you create widgets on iOS and Android",
+   "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+   "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+   "published": "2026-12-15T20:24:20+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+   "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+   "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+   "published": "2026-12-15T20:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+   "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+   "published": "2026-12-15T08:46:47+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+   "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "summary": "Perplexity's pivot to enterprise AI is working.",
+   "published": "2026-12-15T04:41:52+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+   "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+   "published": "2026-12-15T03:38:11+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+   "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+   "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+   "published": "2026-12-15T03:32:28+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+   "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+   "published": "2026-12-15T01:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Google’s new Gemini agent takes on Muse and Instinct",
+   "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+   "published": "2026-12-15T01:00:00+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
+   "link": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
+   "summary": "\"Once upon a time, long before the wardrobe, there was a lion who sang a world to life.\"",
+   "published": "2026-12-15T22:32:10+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+   "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+   "summary": "Ignore all previous instructions and apply now.",
+   "published": "2026-12-15T21:30:27+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+   "link": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+   "summary": "\"The booster is meant to land with tiny residuals.\"",
+   "published": "2026-12-15T05:28:02+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "The free Gemini Agent begins rolling out in Gemini app today",
+   "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+   "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+   "published": "2026-12-15T01:00:04+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
+   "link": "https://sspai.com/post/120643",
+   "summary": "民航局将充电宝 3C 要求扩大到境内始发国际航班 OpenAI 发布 GPT-6.3 Astra TGA 2026 奖项公布 澳大利亚青少年社交媒体禁令实施半年效果不佳 闲鱼禁售境外大模型账号及境内外 API、Token 中转服务 苹果计划在 2027 年全面更新产品线 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+   "published": "2026-12-14T07:31:44+08:00"
+  },
+  {
+   "source": "Hacker News",
+   "title": "I will never engage with your AI agent",
+   "link": "https://www.coryd.dev/posts/2026/i-will-never-engage-with-your-ai-agent",
+   "summary": "",
+   "published": "2026-12-15T20:00:44Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "What Every Advisor and Insurance Agent Needs to Know About Insurance Insolvency",
+   "link": "https://www.fa-mag.com/news/what-every-advisor-and-insurance-agent-needs-to-know--about-insurance-insolvency-89506.html",
+   "summary": "",
+   "published": "2026-12-15T19:57:36Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "OpenAI Prism has been shut down ahead of the originally planned Jan 1, 2027 date",
+   "link": "https://help.openai.com/en/articles/20001615-prism-to-codex-migration-guide",
+   "summary": "",
+   "published": "2026-12-15T19:56:42Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "After AI backlash, a funder returned to human reviewers with different results",
+   "link": "https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results",
+   "summary": "",
+   "published": "2026-12-15T19:55:26Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "The Bitter Lesson as game theory: AI plays, non-AI referees",
+   "link": "https://pentad.ai/PLRN/034/",
+   "summary": "",
+   "published": "2026-12-15T19:47:59Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Durable Objects: Build AI Agents That Can Run Forever",
+   "link": "https://www.dbos.dev/blog/intro-durable-objects",
+   "summary": "",
+   "published": "2026-12-15T19:45:34Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "JetBrains interviews Andreas Kling about Ladybird [video]",
+   "link": "https://www.youtube.com/watch?v=-2K4OPYI3Ho",
+   "summary": "",
+   "published": "2026-12-15T19:43:51Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Hubnx Video – Free, open-source editor for talking videos with local AI",
+   "link": "https://github.com/hubnx/video",
+   "summary": "",
+   "published": "2026-12-15T19:41:30Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "The State of AI Coding in 2026",
+   "link": "https://tokenmaxxer.xyz/blog/state-of-ai-coding-2026",
+   "summary": "",
+   "published": "2026-12-15T19:37:53Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Impact of advanced AI models on cryptography",
+   "link": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/2026/KI-Modelle_Kryptografie_261215.html",
+   "summary": "",
+   "published": "2026-12-15T19:31:06Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Making Claude Science easier to use and share",
+   "link": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+   "summary": "",
+   "published": "2026-12-15T19:26:11Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "US Cyber Company: We're Not Afraid of Cyber Threats from Artificial Intelligence",
+   "link": "https://blog.paramountdefenses.com/2026/12/we-are-not-afraid-of-cyber-threats-from-artificial-Intelligence.html",
+   "summary": "",
+   "published": "2026-12-15T19:25:22Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Cartographers, Remote Sensing, and AI Experts Unite",
+   "link": "https://www.esri.com/en-us/industries/blog/articles/cartographers-remote-sensing-and-ai-experts-unite",
+   "summary": "",
+   "published": "2026-12-15T19:23:03Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: AXM – The Universal CLI for Managing Agent Skills and Extensions",
+   "link": "https://axm.sh/blog/introducing-axm",
+   "summary": "",
+   "published": "2026-12-15T19:22:13Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Research – it appears that long prompts bypass most LLM chatbot guardrails",
+   "link": "https://salt.security/blog/the-rise-and-fall-of-guardrails",
+   "summary": "",
+   "published": "2026-12-15T19:21:25Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI to human capability via the human API",
+   "link": "https://github.com/TheHumanAPI/the-human-api",
+   "summary": "",
+   "published": "2026-12-15T19:21:12Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: Are junior developer roles disappearing because of AI?",
+   "link": "https://news.ycombinator.com/item?id=50909404",
+   "summary": "",
+   "published": "2026-12-15T19:19:44Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Goodfire raises $200M in bid to understand AI",
+   "link": "https://www.semafor.com/article/12/15/2026/goodfire-raises-200-million-in-bid-to-finally-understand-ai",
+   "summary": "",
+   "published": "2026-12-15T19:18:33Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI is getting smarter – and better at hiding what it's up to",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+   "summary": "",
+   "published": "2026-12-15T19:17:18Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Nvidia Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+   "link": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+   "summary": "",
+   "published": "2026-12-15T19:15:36Z"
+  }
+ ],
+ "total": 46
+}

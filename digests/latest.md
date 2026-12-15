@@ -1,37 +1,37 @@
-# 2026-12-13 AI 资讯日报（降级·标题清单版）
+# 2026-12-15 AI 资讯日报（降级·标题清单版）
 
 > 模型总结不可用：未配置 OPENROUTER_API_KEY。以下为原始条目，仅供参考。
 
-- **2026年度AI十大趋势发布｜量子位智库**（量子位）
-- **经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027**（量子位）
-- **采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027**（量子位）
-- **OpenAI证明π与e代数独立，只用21页**（量子位）
-- **昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027**（量子位）
-- **仅145页论文！黎曼猜想被OpenAI用全新方法证明**（量子位）
-- **GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2**（量子位）
-- **Researchers found that video games like Tetris can hinder AI cyberattacks**（TechCrunch AI）
-- **Google may have paused its work with data labeling startup Mercor**（TechCrunch AI）
-- **Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers**（TechCrunch AI）
-- **OpenAI reportedly sees major revenue slowdown**（TechCrunch AI）
-- **AI vultures devour remains of bankrupt companies and feast on employee data**（Ars Technica）
-- **As medical bills crush Americans, healthcare CEOs take home $4.3B: Report**（Ars Technica）
+- **国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！**（量子位）
+- **物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车**（量子位）
+- **国产超节点，“旗舰”来了！**（量子位）
+- **阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应**（量子位）
+- **倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了**（量子位）
+- **正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍**（量子位）
+- **成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」**（量子位）
+- **从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案**（量子位）
+- **AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单**（量子位）
+- **AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏**（量子位）
+- **Nvidia reportedly pauses AI chip shipments to China**（TechCrunch AI）
+- **Freebuff raises $15M as it bets ads can pay for free AI tools**（TechCrunch AI）
+- **UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct**（TechCrunch AI）
+- **Claude now lets you create widgets on iOS and Android**（TechCrunch AI）
+- **Neuralwatt says it can double inference capacity without new power plants — here’s how**（TechCrunch AI）
+- **Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out**（TechCrunch AI）
+- **Perplexity raises at $35B valuation with participation from Nvidia**（TechCrunch AI）
+- **OpenAI’s Skydive offers high-speed voice-controlled computer use**（TechCrunch AI）
+- **Apple says Siri Recap and Live Rewind won’t ship with its latest software update**（TechCrunch AI）
+- **Kara raises $8.2M to cool AI chips with lab-grown diamonds**（TechCrunch AI）
+- **Google’s new Gemini agent takes on Muse and Instinct**（TechCrunch AI）
+- **A majestic Aslan is front and center in new Magician's Nephew trailer**（Ars Technica）
 - **Ars is looking to hire a senior AI reporter—apply if that's you!**（Ars Technica）
-- **Voyager 1 stopped communicating, so NASA tried turning it off and on again**（Ars Technica）
-- **Noise complaints soar as delivery drones reach more US cities, FAA data shows**（Ars Technica）
-- **myQ revises terms of service after seeking “irrevocable” rights to users’ footage**（Ars Technica）
+- **SpaceX's next Starship flight will shut main engines down 1 second earlier**（Ars Technica）
+- **The free Gemini Agent begins rolling out in Gemini app today**（Ars Technica）
 - **派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班**（少数派）
-- **2026 全球主流 AI 大模型实测盘点**（少数派）
-- **AI 时代，孩子还需要培养阅读能力吗？**（少数派）
-- **Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch**（Hacker News）
-- **Best AI Companies**（Hacker News）
-- **An engineer let an AI agent run his Hinge profile for 48 hours**（Hacker News）
-- **US space, energy and patent agencies hit by new AI hacking wave, data shows**（Hacker News）
-- **Show HN: Nano Banana 3 – 8K AI images, native RGBA transparent PNGs and layers**（Hacker News）
-- **All I want for Christmas is a mass casualty AI incident**（Hacker News）
-- **Show HN: Polaris – The Decisions Inbox for Coding Agents**（Hacker News）
-- **AI's Biggest Impact on Cyberwarfare Could Go Unnoticed**（Hacker News）
-- **What a GPU is, and how it works**（Hacker News）
-- **Project Vellum – Meta's effort to train AI on books without paying the author**（Hacker News）
+- **I will never engage with your AI agent**（Hacker News）
+- **What Every Advisor and Insurance Agent Needs to Know About Insurance Insolvency**（Hacker News）
+- **OpenAI Prism has been shut down ahead of the originally planned Jan 1, 2027 date**（Hacker News）
+- **After AI backlash, a funder returned to human reviewers with different results**（Hacker News）
 
 ---
-*生成：GitHub Actions + 免费模型 degraded · 条目数 40 · 零积分*
+*生成：GitHub Actions + 免费模型 degraded · 条目数 45 · 零积分*
