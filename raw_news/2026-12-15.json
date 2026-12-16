@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T04:02:21.549918+08:00",
+ "generated_at": "2026-12-16T20:06:45.822188+08:00",
  "window": [
   "2026-12-15T00:00:00+08:00",
   "2026-12-16T00:00:00+08:00"
@@ -174,159 +174,166 @@
    "published": "2026-12-15T05:28:02+08:00"
   },
   {
-   "source": "Ars Technica",
-   "title": "The free Gemini Agent begins rolling out in Gemini app today",
-   "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-   "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
-   "published": "2026-12-15T01:00:04+08:00"
+   "source": "少数派",
+   "title": "有关后量子加密，你值得了解的这些事",
+   "link": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
+   "summary": "在此前的《向后量子密码学的提前迁移》中，我们介绍了最近AI在数学研究上的进展，如何打乱了密码学界原本为应对量子计算而制定的迁移计划。本文中，我们继续这个话题，从一次具体的上网经历出发，聊聊这些变化和你 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+   "published": "2026-12-16T15:23:01+08:00"
   },
   {
    "source": "少数派",
-   "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
-   "link": "https://sspai.com/post/120643",
-   "summary": "民航局将充电宝 3C 要求扩大到境内始发国际航班 OpenAI 发布 GPT-6.3 Astra TGA 2026 奖项公布 澳大利亚青少年社交媒体禁令实施半年效果不佳 闲鱼禁售境外大模型账号及境内外 API、Token 中转服务 苹果计划在 2027 年全面更新产品线 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
-   "published": "2026-12-14T07:31:44+08:00"
+   "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+   "link": "https://sspai.com/post/118379",
+   "summary": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。 查看全文",
+   "published": "2026-12-16T11:08:23+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
+   "link": "https://sspai.com/post/120800",
+   "summary": "Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。 查看全文",
+   "published": "2026-12-16T09:30:35+08:00"
   },
   {
    "source": "Hacker News",
-   "title": "I will never engage with your AI agent",
-   "link": "https://www.coryd.dev/posts/2026/i-will-never-engage-with-your-ai-agent",
+   "title": "Howard Lutnick hints at Anthropic behind Jensen Huang media attack",
+   "link": "https://twitter.com/howardlutnick/status/2133042053911130466",
    "summary": "",
-   "published": "2026-12-15T20:00:44Z"
+   "published": "2026-12-16T12:01:54Z"
   },
   {
    "source": "Hacker News",
-   "title": "What Every Advisor and Insurance Agent Needs to Know About Insurance Insolvency",
-   "link": "https://www.fa-mag.com/news/what-every-advisor-and-insurance-agent-needs-to-know--about-insurance-insolvency-89506.html",
+   "title": "Proving passive 3D quantum memory with Gemini 4 and Lean [video]",
+   "link": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
    "summary": "",
-   "published": "2026-12-15T19:57:36Z"
+   "published": "2026-12-16T12:00:17Z"
   },
   {
    "source": "Hacker News",
-   "title": "OpenAI Prism has been shut down ahead of the originally planned Jan 1, 2027 date",
-   "link": "https://help.openai.com/en/articles/20001615-prism-to-codex-migration-guide",
+   "title": "Ynotbit 0.9.0: A Feed, Files in Letters, and an API for AI Assistants",
+   "link": "https://lynxline.com/posts/ynotbit-0-9-0/",
    "summary": "",
-   "published": "2026-12-15T19:56:42Z"
+   "published": "2026-12-16T11:58:38Z"
   },
   {
    "source": "Hacker News",
-   "title": "After AI backlash, a funder returned to human reviewers with different results",
-   "link": "https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results",
+   "title": "GPT-6.3 Astra vs. Claude Opus 5.5 for code review: 2x the bugs, 5.9x the cost",
+   "link": "https://kodus.io/en/gpt-astra-vs-claude/",
    "summary": "",
-   "published": "2026-12-15T19:55:26Z"
+   "published": "2026-12-16T11:57:57Z"
   },
   {
    "source": "Hacker News",
-   "title": "The Bitter Lesson as game theory: AI plays, non-AI referees",
-   "link": "https://pentad.ai/PLRN/034/",
+   "title": "Most of your Claude bill is probably the model rereading the conversation",
+   "link": "https://ajaychavda.com/blog/most-of-your-claude-bill-is-probably-the-model-rereading-the-conversation",
    "summary": "",
-   "published": "2026-12-15T19:47:59Z"
+   "published": "2026-12-16T11:56:12Z"
   },
   {
    "source": "Hacker News",
-   "title": "Durable Objects: Build AI Agents That Can Run Forever",
-   "link": "https://www.dbos.dev/blog/intro-durable-objects",
+   "title": "Anthropic CEO Spending More Time on AI Lab's Biology Work",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/anthropic-ceo-amodei-spending-more-time-on-ai-lab-s-biology-work",
    "summary": "",
-   "published": "2026-12-15T19:45:34Z"
+   "published": "2026-12-16T11:51:40Z"
   },
   {
    "source": "Hacker News",
-   "title": "JetBrains interviews Andreas Kling about Ladybird [video]",
-   "link": "https://www.youtube.com/watch?v=-2K4OPYI3Ho",
+   "title": "Show HN: AI-Swarms – Connect local LLMs across locations into one network",
+   "link": "https://github.com/rainer-sharp/Ai-Swarms.net",
    "summary": "",
-   "published": "2026-12-15T19:43:51Z"
+   "published": "2026-12-16T11:33:43Z"
   },
   {
    "source": "Hacker News",
-   "title": "Show HN: Hubnx Video – Free, open-source editor for talking videos with local AI",
-   "link": "https://github.com/hubnx/video",
+   "title": "Hyperset, a coding agent with runtime vision and automatic verification",
+   "link": "https://hypersetai.com",
    "summary": "",
-   "published": "2026-12-15T19:41:30Z"
+   "published": "2026-12-16T11:24:04Z"
   },
   {
    "source": "Hacker News",
-   "title": "The State of AI Coding in 2026",
-   "link": "https://tokenmaxxer.xyz/blog/state-of-ai-coding-2026",
+   "title": "OpenAI Solves Beal's Conjecture, the $1M Math Prize Problem",
+   "link": "https://www.alphaxiv.org/abs/2612.beals-conjecture-and-primes-of-order-three",
    "summary": "",
-   "published": "2026-12-15T19:37:53Z"
+   "published": "2026-12-16T11:21:26Z"
   },
   {
    "source": "Hacker News",
-   "title": "Impact of advanced AI models on cryptography",
-   "link": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/2026/KI-Modelle_Kryptografie_261215.html",
+   "title": "OmniRoute Review: 1.6B Free Tokens for Claude Code? Not",
+   "link": "https://pawelmiech.com/ai/claude-code/llm/fact-check/2026/12/15/omniroute-1-6-billion-free-tokens.html",
    "summary": "",
-   "published": "2026-12-15T19:31:06Z"
+   "published": "2026-12-16T11:21:07Z"
   },
   {
    "source": "Hacker News",
-   "title": "Making Claude Science easier to use and share",
-   "link": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+   "title": "Study links AI to rising unemployment in Switzerland",
+   "link": "https://www.kadoa.com/companies/insights/generative-ai-unemployment",
    "summary": "",
-   "published": "2026-12-15T19:26:11Z"
+   "published": "2026-12-16T11:19:29Z"
   },
   {
    "source": "Hacker News",
-   "title": "US Cyber Company: We're Not Afraid of Cyber Threats from Artificial Intelligence",
-   "link": "https://blog.paramountdefenses.com/2026/12/we-are-not-afraid-of-cyber-threats-from-artificial-Intelligence.html",
+   "title": "Show HN: Loopwise – predict if looping an LLM's layers pays off before training",
+   "link": "https://github.com/demartinogiuseppe/loopwise",
    "summary": "",
-   "published": "2026-12-15T19:25:22Z"
+   "published": "2026-12-16T11:09:57Z"
   },
   {
    "source": "Hacker News",
-   "title": "Cartographers, Remote Sensing, and AI Experts Unite",
-   "link": "https://www.esri.com/en-us/industries/blog/articles/cartographers-remote-sensing-and-ai-experts-unite",
+   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
    "summary": "",
-   "published": "2026-12-15T19:23:03Z"
+   "published": "2026-12-16T11:02:32Z"
   },
   {
    "source": "Hacker News",
-   "title": "Show HN: AXM – The Universal CLI for Managing Agent Skills and Extensions",
-   "link": "https://axm.sh/blog/introducing-axm",
+   "title": "MiniMax Open-Sources MFlashKV, GPU-Driven KV Cache from SSDs at All-HBM Latency",
+   "link": "https://www.storagereview.com/news/minimax-mflashkv-open-source-kv-cache-nvme-ssd",
    "summary": "",
-   "published": "2026-12-15T19:22:13Z"
+   "published": "2026-12-16T10:54:20Z"
   },
   {
    "source": "Hacker News",
-   "title": "Research – it appears that long prompts bypass most LLM chatbot guardrails",
-   "link": "https://salt.security/blog/the-rise-and-fall-of-guardrails",
+   "title": "OpenReview Moves to Per-Submission Funding to Sustain and Strengthen Peer Review",
+   "link": "https://twitter.com/openreviewnet/status/2132897727738503568",
    "summary": "",
-   "published": "2026-12-15T19:21:25Z"
+   "published": "2026-12-16T10:37:57Z"
   },
   {
    "source": "Hacker News",
-   "title": "AI to human capability via the human API",
-   "link": "https://github.com/TheHumanAPI/the-human-api",
+   "title": "Claude Code bug causing reduced usage limits",
+   "link": "https://github.com/anthropics/claude-code/issues/116934",
    "summary": "",
-   "published": "2026-12-15T19:21:12Z"
+   "published": "2026-12-16T10:35:44Z"
   },
   {
    "source": "Hacker News",
-   "title": "Ask HN: Are junior developer roles disappearing because of AI?",
-   "link": "https://news.ycombinator.com/item?id=50909404",
+   "title": "Jensen Huang 'admits to more affairs with foreign nationals'",
+   "link": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
    "summary": "",
-   "published": "2026-12-15T19:19:44Z"
+   "published": "2026-12-16T10:33:57Z"
   },
   {
    "source": "Hacker News",
-   "title": "Goodfire raises $200M in bid to understand AI",
-   "link": "https://www.semafor.com/article/12/15/2026/goodfire-raises-200-million-in-bid-to-finally-understand-ai",
+   "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+   "link": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
    "summary": "",
-   "published": "2026-12-15T19:18:33Z"
+   "published": "2026-12-16T10:32:10Z"
   },
   {
    "source": "Hacker News",
-   "title": "AI is getting smarter – and better at hiding what it's up to",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+   "title": "Taxonomy of Open Source, AI and Agentic AI",
+   "link": "https://openintelligence.foundation/open-source-ai-taxonomy/",
    "summary": "",
-   "published": "2026-12-15T19:17:18Z"
+   "published": "2026-12-16T10:29:34Z"
   },
   {
    "source": "Hacker News",
-   "title": "Nvidia Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
-   "link": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+   "title": "Microsoft 365 SoftSeal and ADV260002: what to check on your domain",
+   "link": "https://dmarcguard.io/blog/microsoft-365-softseal-adv260002/",
    "summary": "",
-   "published": "2026-12-15T19:15:36Z"
+   "published": "2026-12-16T10:28:04Z"
   }
  ],
- "total": 46
+ "total": 47
 }

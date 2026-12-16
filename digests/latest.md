@@ -26,12 +26,12 @@
 - **A majestic Aslan is front and center in new Magician's Nephew trailer**（Ars Technica）
 - **Ars is looking to hire a senior AI reporter—apply if that's you!**（Ars Technica）
 - **SpaceX's next Starship flight will shut main engines down 1 second earlier**（Ars Technica）
-- **The free Gemini Agent begins rolling out in Gemini app today**（Ars Technica）
-- **派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班**（少数派）
-- **I will never engage with your AI agent**（Hacker News）
-- **What Every Advisor and Insurance Agent Needs to Know About Insurance Insolvency**（Hacker News）
-- **OpenAI Prism has been shut down ahead of the originally planned Jan 1, 2027 date**（Hacker News）
-- **After AI backlash, a funder returned to human reviewers with different results**（Hacker News）
+- **有关后量子加密，你值得了解的这些事**（少数派）
+- **用好 AI 的第一步：折腾提示词之前，先搞懂数据安全**（少数派）
+- **派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等**（少数派）
+- **Howard Lutnick hints at Anthropic behind Jensen Huang media attack**（Hacker News）
+- **Proving passive 3D quantum memory with Gemini 4 and Lean [video]**（Hacker News）
+- **Ynotbit 0.9.0: A Feed, Files in Letters, and an API for AI Assistants**（Hacker News）
 
 ---
 *生成：GitHub Actions + 免费模型 degraded · 条目数 45 · 零积分*
