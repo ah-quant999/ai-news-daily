@@ -1,0 +1,332 @@
+{
+ "generated_at": "2026-12-17T14:54:41.258360+08:00",
+ "window": [
+  "2026-12-16T00:00:00+08:00",
+  "2026-12-17T00:00:00+08:00"
+ ],
+ "items": [
+  {
+   "source": "量子位",
+   "title": "李连杰，已经在用Seedance 2.6了！",
+   "link": "https://www.qbitai.com/2026/12/517567.html",
+   "summary": "用上了5年前的芯片",
+   "published": "2026-12-16T18:43:47+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+   "link": "https://www.qbitai.com/2026/12/517585.html",
+   "summary": "早4个月的RabbitVis：能拆122层，还省一半钱",
+   "published": "2026-12-16T18:42:32+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+   "link": "https://www.qbitai.com/2026/12/517538.html",
+   "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
+   "published": "2026-12-16T17:43:28+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+   "link": "https://www.qbitai.com/2026/12/517531.html",
+   "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+   "published": "2026-12-16T15:33:27+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+   "link": "https://www.qbitai.com/2026/12/517527.html",
+   "summary": "多场景交互AI硬件解决方案发布",
+   "published": "2026-12-16T15:17:20+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+   "link": "https://www.qbitai.com/2026/12/517519.html",
+   "summary": "怎么开的？没准你也能自己搓一个",
+   "published": "2026-12-16T09:45:06+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+   "link": "https://www.qbitai.com/2026/12/517511.html",
+   "summary": "“每瓦吞吐量就是收入。”",
+   "published": "2026-12-16T09:18:27+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+   "link": "https://www.qbitai.com/2026/12/517503.html",
+   "summary": "重塑算力分配",
+   "published": "2026-12-16T08:30:35+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+   "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+   "published": "2026-12-16T23:54:58+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+   "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+   "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+   "published": "2026-12-16T23:34:04+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+   "published": "2026-12-16T22:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "summary": "The Muse app will be available only on iOS in India at launch.",
+   "published": "2026-12-16T11:42:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+   "published": "2026-12-16T07:48:41+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+   "published": "2026-12-16T07:35:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+   "published": "2026-12-16T05:34:10+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "A new kind of cyberattack is targeting coding agents",
+   "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+   "published": "2026-12-16T04:49:47+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Will a cuter robot get physical AI into homes faster?",
+   "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+   "published": "2026-12-16T04:28:45+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "AI agents are running into a busywork problem",
+   "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+   "published": "2026-12-16T03:48:51+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+   "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+   "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+   "published": "2026-12-16T23:14:56+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+   "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+   "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+   "published": "2026-12-16T20:15:53+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+   "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+   "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+   "published": "2026-12-16T07:33:33+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+   "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+   "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+   "published": "2026-12-16T02:49:20+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+   "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+   "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+   "published": "2026-12-16T02:00:31+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "有关后量子加密，你值得了解的这些事",
+   "link": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
+   "summary": "在此前的《向后量子密码学的提前迁移》中，我们介绍了最近AI在数学研究上的进展，如何打乱了密码学界原本为应对量子计算而制定的迁移计划。本文中，我们继续这个话题，从一次具体的上网经历出发，聊聊这些变化和你 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+   "published": "2026-12-16T15:23:01+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+   "link": "https://sspai.com/post/118379",
+   "summary": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。 查看全文",
+   "published": "2026-12-16T11:08:23+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
+   "link": "https://sspai.com/post/120800",
+   "summary": "Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。 查看全文",
+   "published": "2026-12-16T09:30:35+08:00"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Dx it, increasing Accuracy and Saving tokens for AI based coding tools",
+   "link": "https://github.com/mrsachindixit/dxit",
+   "summary": "",
+   "published": "2026-12-17T06:50:53Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: An agents-friendly, keyboard-first control tool for LibreVNA",
+   "link": "https://github.com/hmldns/librevnactl",
+   "summary": "",
+   "published": "2026-12-17T06:46:14Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Gmail \"Send as\" for third-party accounts is staying",
+   "link": "https://support.google.com/mail/answer/17101213?hl=en",
+   "summary": "",
+   "published": "2026-12-17T06:42:36Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "JJ Helped Shield Google from the Impact of Coding Agents at Scale [video]",
+   "link": "https://www.youtube.com/watch?v=0SRU_lnlqWM",
+   "summary": "",
+   "published": "2026-12-17T06:39:39Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI Isn't Ending Jobs. It's Doing Something Weird",
+   "link": "https://www.youtube.com/watch?v=PXoNEuMOKks",
+   "summary": "",
+   "published": "2026-12-17T06:35:41Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Meant.sh plain English to shell commands, local version for zsh",
+   "link": "https://meant.sh",
+   "summary": "",
+   "published": "2026-12-17T06:30:14Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Help AI agents find the right investors",
+   "link": "https://fundspec.org/",
+   "summary": "",
+   "published": "2026-12-17T06:26:46Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+   "link": "https://www.reuters.com/legal/litigation/chinese-companies-hunt-access-ai-chips-cat-and-mouse-game-with-us-2026-12-17/",
+   "summary": "",
+   "published": "2026-12-17T06:26:26Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ireland 'extremely exposed' to risks of AI bubble – ESRI",
+   "link": "https://www.rte.ie/news/business/2026/1217/1603158-esri-economy-ai-bubble/",
+   "summary": "",
+   "published": "2026-12-17T05:59:38Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Hundreds of parliamentary speeches likely written with AI, analysis finds",
+   "link": "https://www.cbc.ca/news/politics/artificial-intelligence-mp-speeches-parliament-9.7453581",
+   "summary": "",
+   "published": "2026-12-17T05:55:59Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: AgentOps-10D – 10d production multi-agent swarm telemetry (30.9k rows)",
+   "link": "https://github.com/BlackBadHope/agentops-10d",
+   "summary": "",
+   "published": "2026-12-17T05:54:57Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Evaluating sandbox agents with Harbor on Gemini platform",
+   "link": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+   "summary": "",
+   "published": "2026-12-17T05:36:34Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "HimitsuShell: Compile shell scripts to self contained obfuscated executables",
+   "link": "https://github.com/HimitsuShell/HimitsuShell",
+   "summary": "",
+   "published": "2026-12-17T05:18:40Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: What's the new paradigm for AI-native Cloud Computing Infrastructure?",
+   "link": "https://news.ycombinator.com/item?id=50931036",
+   "summary": "",
+   "published": "2026-12-17T05:13:58Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Local-first calls where each character is a distinct AI inference",
+   "link": "https://imperialdaily.com",
+   "summary": "",
+   "published": "2026-12-17T05:12:49Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Execution Confidence Gate Calculator – should your agent act or escalate?",
+   "link": "https://huggingface.co/spaces/sriharsha-cr/execution-confidence-gate",
+   "summary": "",
+   "published": "2026-12-17T05:12:42Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Microapps, open-source desktop app sandbox for Agent built apps",
+   "link": "https://github.com/RohitEdathil/microapps",
+   "summary": "",
+   "published": "2026-12-17T04:46:07Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "(Not) Solitaire",
+   "link": "https://notsolitaire.com/",
+   "summary": "",
+   "published": "2026-12-17T04:45:49Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "SphereLUT – Zero-multiply K(4) LUT LLM runtime in zero-dep C++20",
+   "link": "https://github.com/inSeas0n/SphereLUT",
+   "summary": "",
+   "published": "2026-12-17T04:43:08Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides in LLMs",
+   "link": "https://arxiv.org/abs/2612.03914",
+   "summary": "",
+   "published": "2026-12-17T04:40:44Z"
+  }
+ ],
+ "total": 46
+}
