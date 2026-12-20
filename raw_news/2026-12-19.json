@@ -1,0 +1,283 @@
+{
+ "generated_at": "2026-12-20T13:55:58.530504+08:00",
+ "window": [
+  "2026-12-19T00:00:00+08:00",
+  "2026-12-20T00:00:00+08:00"
+ ],
+ "items": [
+  {
+   "source": "量子位",
+   "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+   "link": "https://www.qbitai.com/2026/12/518011.html",
+   "summary": "想成为死前发财的游戏界梵高。",
+   "published": "2026-12-19T23:59:08+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+   "link": "https://www.qbitai.com/2026/12/518009.html",
+   "summary": "没拍到的东西，也能被AI猜出来了！",
+   "published": "2026-12-19T23:56:44+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+   "link": "https://www.qbitai.com/2026/12/517999.html",
+   "summary": "",
+   "published": "2026-12-19T15:39:59+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+   "link": "https://www.qbitai.com/2026/12/517993.html",
+   "summary": "从预测结构到设计功能，生命科学迎来关键跃迁",
+   "published": "2026-12-19T08:48:24+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+   "link": "https://www.qbitai.com/2026/12/517995.html",
+   "summary": "未来数学论文的价值更多体现在叙事上",
+   "published": "2026-12-19T08:44:48+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+   "link": "https://www.qbitai.com/2026/12/517989.html",
+   "summary": "编程成本暴降30%",
+   "published": "2026-12-19T08:38:55+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+   "published": "2026-12-19T07:43:27+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+   "published": "2026-12-19T06:19:44+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+   "published": "2026-12-19T04:48:26+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+   "published": "2026-12-19T00:00:00+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Trump aims to cement lax methane rules for oil and gas",
+   "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+   "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+   "published": "2026-12-19T20:15:32+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+   "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+   "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+   "published": "2026-12-19T07:23:02+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+   "published": "2026-12-19T05:59:31+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+   "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+   "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+   "published": "2026-12-19T05:06:44+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+   "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+   "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
+   "published": "2026-12-19T01:45:32+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+   "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+   "published": "2026-12-19T01:00:22+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+   "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+   "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+   "published": "2026-12-19T00:33:45+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
+   "link": "https://sspai.com/post/120954",
+   "summary": "Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。 查看全文",
+   "published": "2026-12-18T08:47:22+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+   "link": "https://sspai.com/post/120090",
+   "summary": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。 查看全文",
+   "published": "2026-12-17T14:16:18+08:00"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Preparing for Autonomous AI Attacks: Lessons from Artex",
+   "link": "https://7ai.com/research/artex",
+   "summary": "",
+   "published": "2026-12-20T05:41:31Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claims of Gemini discovering NSA backdoors in P-521 and other p-curves",
+   "link": "https://twitter.com/MORFMOD/status/2134479415975477446",
+   "summary": "",
+   "published": "2026-12-20T05:39:36Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Lip-sync cartoon avatars in the browser (no AI model, no upload)",
+   "link": "https://tools.spbasic.com/lip-sync-studio/",
+   "summary": "",
+   "published": "2026-12-20T05:39:33Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "NeoPINE – a modern re-implementation of PINE / ALPINE terminal email client",
+   "link": "https://github.com/tenox7/neopine",
+   "summary": "",
+   "published": "2026-12-20T05:37:52Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "What If Friday Night Was Anthropic's Move 37?",
+   "link": "https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy",
+   "summary": "",
+   "published": "2026-12-20T05:22:42Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Nora AI chatbot refuses to say who won 2020 and 2024 elections",
+   "link": "https://bsky.app/profile/thedavidpakmanshow.bsky.social/post/3n52f3fjeoc22",
+   "summary": "",
+   "published": "2026-12-20T04:29:19Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "NO-CLAUDE: Apache 2.0-NC license with logging of ClaudeBot access",
+   "link": "https://no-claude.com/",
+   "summary": "",
+   "published": "2026-12-20T04:18:32Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: CapyRun – Turn plain-language tasks into local, sandboxed AI apps",
+   "link": "https://capy.run/",
+   "summary": "",
+   "published": "2026-12-20T04:15:15Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "A new way to learn with AI",
+   "link": "https://learn.pollium.io/",
+   "summary": "",
+   "published": "2026-12-20T04:04:14Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Harness that makes multi-agent collaboration the default",
+   "link": "https://github.com/ringlochid/polyact-cli",
+   "summary": "",
+   "published": "2026-12-20T03:40:43Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: AI Singularity Dashboard – A two-track CES bottleneck index",
+   "link": "https://dyz.io/en/singularity/",
+   "summary": "",
+   "published": "2026-12-20T03:28:44Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Look at HN:Economic Mycelium Macro and supply-chain shock propagation(Rust/WASM)",
+   "link": "https://github.com/Nadyuksystems/The-Economic-Mycelium",
+   "summary": "",
+   "published": "2026-12-20T03:04:18Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Token Purchasing Parity- a Big Mac Index for AI Lab Credits",
+   "link": "https://tokenppr.com/",
+   "summary": "",
+   "published": "2026-12-20T02:50:49Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+   "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "summary": "",
+   "published": "2026-12-20T02:44:21Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Par – run many shell commands in one agent tool call, ~98% fewer tokens",
+   "link": "https://github.com/ravegoth/agentic-par",
+   "summary": "",
+   "published": "2026-12-20T02:41:25Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "MAnycastR: Tool for an Open, Fast Responsible and Efficient Daily Anycast Census",
+   "link": "https://arxiv.org/abs/2503.20554",
+   "summary": "",
+   "published": "2026-12-20T02:37:10Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Linux on Android: Multi-Container Linux Workbench for Android",
+   "link": "https://linuxonandroid.com/",
+   "summary": "",
+   "published": "2026-12-20T02:35:14Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+   "summary": "",
+   "published": "2026-12-20T02:34:15Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Models' stances on AI debates depend on who's asking",
+   "link": "https://sophronresearch.org/singularity-sycophancy/",
+   "summary": "",
+   "published": "2026-12-20T02:15:09Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "LLM Spam",
+   "link": "https://sjer.red/blog/2026/llm-spam/",
+   "summary": "",
+   "published": "2026-12-20T02:08:14Z"
+  }
+ ],
+ "total": 39
+}

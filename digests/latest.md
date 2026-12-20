@@ -1,37 +1,37 @@
-# 2026-12-18 AI 资讯日报（降级·标题清单版）
+# 2026-12-19 AI 资讯日报（降级·标题清单版）
 
 > 模型总结不可用：未配置 OPENROUTER_API_KEY。以下为原始条目，仅供参考。
 
-- **创造奇迹！腾势Z量产电车纽北圈速第一**（量子位）
-- **刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创**（量子位）
-- **两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞**（量子位）
-- **对话陈安妮：搞破产了都要做仿生Agent**（量子位）
-- **谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权**（量子位）
-- **L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费**（量子位）
-- **Thinking Machines launches its real-time AI model in limited preview**（TechCrunch AI）
-- **India’s deep tech ambitions collide with its VCs’ risk appetite**（TechCrunch AI）
-- **Grok offered suicide advice to a man who gambled away his savings, lawsuit says**（TechCrunch AI）
-- **Mercor acknowledges customers paused projects after security incident**（TechCrunch AI）
-- **Lutnick stands by embattled Nvidia CEO Jensen Huang**（TechCrunch AI）
-- **Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China**（TechCrunch AI）
-- **Small pipes could be a big business — if Autofac can automate it**（TechCrunch AI）
-- **Mistral takes aim at China’s open AI dominance with 2 new models**（TechCrunch AI）
-- **Lovable now lets you vibe-code native iOS and Android apps**（TechCrunch AI）
-- **Meta’s Muse wants to be the voice of your app**（TechCrunch AI）
-- **Claude will now let you trigger tasks and write emails by voice**（TechCrunch AI）
-- **Nvidia’s board told to testify publicly about chip smuggling next year**（TechCrunch AI）
-- **Pocket says it has sold 600K devices as it preps to launch an agent for work automation**（TechCrunch AI）
-- **Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?**（Ars Technica）
-- **OpenAI reportedly delays smart speaker as it mulls potential business use**（Ars Technica）
-- **LG announces "AI sidekick" software for its 2027 monitors**（Ars Technica）
+- **清华数学系退学转码做3A，他带着1个亿逐梦游戏圈**（量子位）
+- **绷，GPT-6.3 Astra学会汽修了，听声就能修。。。**（量子位）
+- **A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元**（量子位）
+- **AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027**（量子位）
+- **菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明**（量子位）
+- **刚刚，谷歌发布新一代Gemini：为并行开发而生**（量子位）
+- **a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse**（TechCrunch AI）
+- **EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension**（TechCrunch AI）
+- **Anthropic wants to pace AI development. Wall Street is betting on acceleration.**（TechCrunch AI）
+- **OpenAI adds live video chat to ChatGPT**（TechCrunch AI）
+- **Trump aims to cement lax methane rules for oil and gas**（Ars Technica）
+- **Chemists turn carbon dioxide from the air into recyclable plastic**（Ars Technica）
+- **Mom sues Google, says Gemini urged teen daughter to run away**（Ars Technica）
+- **Here's the roadmap for Starship's first flight from Florida's Space Coast**（Ars Technica）
+- **Reminder: Donate to win swag in our annual Charity Drive sweepstakes**（Ars Technica）
+- **Anthropic wants to solve biology. It needs scientists’ help.**（Ars Technica）
+- **Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen**（Ars Technica）
 - **派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等**（少数派）
 - **淘宝开店两年多，我开始用 AI 打理自己的生意**（少数派）
-- **派早报：Google 发布决策模型 Gemini Decision 2 等**（少数派）
-- **I'm resigning from Google DeepMind. We must slow AI development – now**（Hacker News）
-- **Why Anthropic's IPO Is So Dangerous [video]**（Hacker News）
-- **Banks Facing AI-Fueled Cyberattacks Suspected from China, State Actors**（Hacker News）
-- **Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)**（Hacker News）
-- **Leading Google AI researcher resigns, warning of 'AI Chernobyl'**（Hacker News）
+- **Preparing for Autonomous AI Attacks: Lessons from Artex**（Hacker News）
+- **Claims of Gemini discovering NSA backdoors in P-521 and other p-curves**（Hacker News）
+- **Lip-sync cartoon avatars in the browser (no AI model, no upload)**（Hacker News）
+- **NeoPINE – a modern re-implementation of PINE / ALPINE terminal email client**（Hacker News）
+- **What If Friday Night Was Anthropic's Move 37?**（Hacker News）
+- **Nora AI chatbot refuses to say who won 2020 and 2024 elections**（Hacker News）
+- **NO-CLAUDE: Apache 2.0-NC license with logging of ClaudeBot access**（Hacker News）
+- **Show HN: CapyRun – Turn plain-language tasks into local, sandboxed AI apps**（Hacker News）
+- **A new way to learn with AI**（Hacker News）
+- **Show HN: Harness that makes multi-agent collaboration the default**（Hacker News）
+- **Show HN: AI Singularity Dashboard – A two-track CES bottleneck index**（Hacker News）
 
 ---
-*生成：GitHub Actions + 免费模型 degraded · 条目数 45 · 零积分*
+*生成：GitHub Actions + 免费模型 degraded · 条目数 39 · 零积分*
