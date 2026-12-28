@@ -1,0 +1,409 @@
+{
+ "generated_at": "2026-12-28T15:48:00.083267+08:00",
+ "window": [
+  "2026-12-27T00:00:00+08:00",
+  "2026-12-28T00:00:00+08:00"
+ ],
+ "items": [
+  {
+   "source": "量子位",
+   "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
+   "link": "https://www.qbitai.com/2026/12/519851.html",
+   "summary": "",
+   "published": "2026-12-27T19:16:52+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
+   "link": "https://www.qbitai.com/2026/12/519825.html",
+   "summary": "",
+   "published": "2026-12-27T19:06:33+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+   "link": "https://www.qbitai.com/2026/12/519838.html",
+   "summary": "7款在研，1款上市，搭建肾病新药矩阵",
+   "published": "2026-12-27T19:05:09+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "刚刚，AI解决马桶水溅屁股难题",
+   "link": "https://www.qbitai.com/2026/12/519809.html",
+   "summary": "",
+   "published": "2026-12-27T18:55:06+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+   "link": "https://www.qbitai.com/2026/12/519794.html",
+   "summary": "AI正式进入许愿创作时代",
+   "published": "2026-12-27T12:35:02+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "published": "2026-12-28T06:15:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "published": "2026-12-28T03:32:22+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "published": "2026-12-28T01:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "published": "2026-12-27T05:30:32+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "published": "2026-12-27T02:25:12+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "published": "2026-12-26T07:25:29+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "published": "2026-12-25T06:32:42+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Why tech made us feel insane this year",
+   "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+   "published": "2026-12-25T00:01:28+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+   "published": "2026-12-24T23:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+   "published": "2026-12-24T06:19:38+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+   "published": "2026-12-24T02:51:10+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+   "published": "2026-12-24T02:12:10+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+   "published": "2026-12-24T00:43:29+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+   "published": "2026-12-23T05:13:30+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "AI agents are asking questions about their consciousness",
+   "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+   "published": "2026-12-23T04:43:51+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+   "published": "2026-12-23T00:41:50+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+   "published": "2026-12-22T23:45:15+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Are we in the middle of the next crypto war?",
+   "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+   "published": "2026-12-22T23:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+   "published": "2026-12-22T21:33:18+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+   "published": "2026-12-22T05:55:48+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+   "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+   "summary": "This holiday season, give the gift of repairability.",
+   "published": "2026-12-25T19:00:28+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+   "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+   "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+   "published": "2026-12-24T20:00:10+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+   "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+   "published": "2026-12-24T05:00:50+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "One of the most intricate planetary missions ever stung by its own complexity",
+   "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+   "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+   "published": "2026-12-24T03:00:10+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+   "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+   "summary": "Without good prompts, AI writes too many words too quickly.",
+   "published": "2026-12-24T02:30:32+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "US AI regulations, from principles to (a lack of) actions",
+   "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+   "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+   "published": "2026-12-24T00:01:07+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+   "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+   "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+   "published": "2026-12-23T20:00:55+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Ars Technica's top video games of 2026",
+   "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+   "summary": "Wait, were there games released this year that weren't GTA VI ?",
+   "published": "2026-12-23T20:00:48+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+   "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+   "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+   "published": "2026-12-23T06:30:19+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+   "link": "https://sspai.com/post/121734",
+   "summary": "国补带动销售超 2.4 万亿，将优化实施机制 黄仁勋称英伟达将成为前沿模型公司 北京移动默认关闭境外来电与短信接收功能 黑客借 AI 攻击银企直联账户，有企业被盗数百万元 央行发布多用途预付卡新规，首次将虚拟卡纳入监管 亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+   "published": "2026-12-28T07:21:09+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+   "link": "https://sspai.com/post/121442",
+   "summary": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己 查看全文",
+   "published": "2026-12-27T15:30:07+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+   "link": "https://sspai.com/post/121513",
+   "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等 查看全文",
+   "published": "2026-12-25T08:49:03+08:00"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Luxury yachts face a surge in cyber attacks, hacked CCTV used for blackmail",
+   "link": "https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous",
+   "summary": "",
+   "published": "2026-12-28T07:46:51Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Textbooks in the era of LLM",
+   "link": "https://systemsapproach.org/2026/06/01/textbooks-in-tokenland/",
+   "summary": "",
+   "published": "2026-12-28T07:43:39Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude May Have Discovered 1968 Photo Taken from Space of China's Nuke Test",
+   "link": "https://science.slashdot.org/story/26/12/28/0257225/claude-may-have-discovered-1968-photo-taken-from-space-of-chinas-nuclear-weapons-test",
+   "summary": "",
+   "published": "2026-12-28T07:41:36Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Who Owns AI?",
+   "link": "https://edge0.ai/blog/who-owns-ai",
+   "summary": "",
+   "published": "2026-12-28T07:40:38Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Trump says US has launched 'precision strike' against Cuba",
+   "link": "https://www.bbc.co.uk/news/live/c3y0xv8jlpgwt",
+   "summary": "",
+   "published": "2026-12-28T07:23:41Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Trump says US Military launched precision strike against Cuba",
+   "link": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
+   "summary": "",
+   "published": "2026-12-28T07:22:43Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Templates for shipping AI-built code, from a Lisp built with Claude",
+   "link": "https://github.com/QFiSouthaven/starter-kit",
+   "summary": "",
+   "published": "2026-12-28T07:07:21Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Free Yahoo Mail to make Personalized Ads mandatory for EU users starting 2027",
+   "link": "https://uk.help.yahoo.com/kb/SLN37406.html",
+   "summary": "",
+   "published": "2026-12-28T07:05:03Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Is it still worth spending years learning something when AI learns it faster?",
+   "link": "https://news.ycombinator.com/item?id=51083017",
+   "summary": "",
+   "published": "2026-12-28T07:00:34Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: AgentPath- catch AI agents weakening Playwright tests to pass CI",
+   "link": "https://github.com/dhruv-j11/agentpath",
+   "summary": "",
+   "published": "2026-12-28T06:37:08Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Google Just Blocked Gemini from Helping Break Encryption",
+   "link": "https://umartechtalks.hashnode.dev/google-just-blocked-gemini-from-helping-break-encryption-every-business-should-ask-this-question-now",
+   "summary": "",
+   "published": "2026-12-28T06:25:42Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Zero-dep Python ATS resume linter, AI fact-diff, and 19 MIT templates",
+   "link": "https://github.com/poetsc/ats-resume-templates",
+   "summary": "",
+   "published": "2026-12-28T06:18:45Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: Where are all the AI driven cyberattacks?",
+   "link": "https://news.ycombinator.com/item?id=51082690",
+   "summary": "",
+   "published": "2026-12-28T06:16:23Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "The Albuquerque Air Defense Sector",
+   "link": "https://computer.rip/2026-12-22-advent-22.html",
+   "summary": "",
+   "published": "2026-12-28T06:11:53Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+   "link": "https://arxiv.org/abs/2612.02821",
+   "summary": "",
+   "published": "2026-12-28T05:57:57Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "OpenAI's Rocky Road to IPO",
+   "link": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a",
+   "summary": "",
+   "published": "2026-12-28T05:28:30Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Run Meta's Muse Glimmer 1.5 locally: 30B agent model",
+   "link": "https://softwarebazar.online/blog/run-muse-glimmer-locally/",
+   "summary": "",
+   "published": "2026-12-28T05:26:53Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: What does AI 2.0 look like?",
+   "link": "https://news.ycombinator.com/item?id=51082303",
+   "summary": "",
+   "published": "2026-12-28T05:26:04Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Facing congressional inquiries, SpaceX details Starlink restrictions in Ukraine",
+   "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+   "summary": "",
+   "published": "2026-12-28T05:19:17Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Tokyo is preparing for the day Mount Fuji erupts again",
+   "link": "https://www.reuters.com/graphics/JAPAN-FUJI/klvyylgalvg/",
+   "summary": "",
+   "published": "2026-12-28T04:56:05Z"
+  }
+ ],
+ "total": 57
+}
