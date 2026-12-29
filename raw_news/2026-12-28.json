@@ -1,0 +1,290 @@
+{
+ "generated_at": "2026-12-29T15:55:08.011305+08:00",
+ "window": [
+  "2026-12-28T00:00:00+08:00",
+  "2026-12-29T00:00:00+08:00"
+ ],
+ "items": [
+  {
+   "source": "量子位",
+   "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+   "link": "https://www.qbitai.com/2026/12/519945.html",
+   "summary": "巨头集体拉闸",
+   "published": "2026-12-28T15:32:44+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+   "link": "https://www.qbitai.com/2026/12/519915.html",
+   "summary": "成本节省率最高达66.5%",
+   "published": "2026-12-28T15:02:16+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+   "link": "https://www.qbitai.com/2026/12/519897.html",
+   "summary": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+   "published": "2026-12-28T13:51:57+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+   "link": "https://www.qbitai.com/2026/12/519893.html",
+   "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+   "published": "2026-12-28T11:59:39+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+   "link": "https://www.qbitai.com/2026/12/519889.html",
+   "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+   "published": "2026-12-28T10:58:09+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+   "link": "https://www.qbitai.com/2026/12/519877.html",
+   "summary": "6天时间，从弱BSD干到强BSD",
+   "published": "2026-12-28T08:37:34+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "published": "2026-12-28T06:15:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "published": "2026-12-28T03:32:22+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "published": "2026-12-28T01:00:00+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Why zombie-ant corpses linger longer",
+   "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+   "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+   "published": "2026-12-29T01:05:07+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Big scientific publisher down for five days due to cybersecurity incident",
+   "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+   "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+   "published": "2026-12-28T23:13:05+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "2026 was the year that AI changed security forever",
+   "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+   "published": "2026-12-28T21:00:38+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+   "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+   "summary": "This holiday season, give the gift of repairability.",
+   "published": "2026-12-25T19:00:28+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+   "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+   "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+   "published": "2026-12-24T20:00:10+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+   "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+   "published": "2026-12-24T05:00:50+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "One of the most intricate planetary missions ever stung by its own complexity",
+   "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+   "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+   "published": "2026-12-24T03:00:10+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+   "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+   "summary": "Without good prompts, AI writes too many words too quickly.",
+   "published": "2026-12-24T02:30:32+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "US AI regulations, from principles to (a lack of) actions",
+   "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+   "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+   "published": "2026-12-24T00:01:07+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+   "link": "https://sspai.com/post/121835",
+   "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ... 查看全文",
+   "published": "2026-12-29T08:26:12+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+   "link": "https://sspai.com/post/121734",
+   "summary": "国补带动销售超 2.4 万亿，将优化实施机制 黄仁勋称英伟达将成为前沿模型公司 北京移动默认关闭境外来电与短信接收功能 黑客借 AI 攻击银企直联账户，有企业被盗数百万元 央行发布多用途预付卡新规，首次将虚拟卡纳入监管 亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+   "published": "2026-12-28T07:21:09+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+   "link": "https://sspai.com/post/121442",
+   "summary": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己 查看全文",
+   "published": "2026-12-27T15:30:07+08:00"
+  },
+  {
+   "source": "Hacker News",
+   "title": "The Big Sleep Theory: When to Sleep in the Era of AI?",
+   "link": "https://arxiv.org/abs/2612.38354",
+   "summary": "",
+   "published": "2026-12-29T07:29:22Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "IP123 AI Proxy",
+   "link": "https://ip123.us/products/ai-proxy/",
+   "summary": "",
+   "published": "2026-12-29T07:29:20Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI traffic light system called NoTraffic brings traffic to a standstill",
+   "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
+   "summary": "",
+   "published": "2026-12-29T07:20:48Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+   "link": "https://news.ycombinator.com/item?id=51100230",
+   "summary": "",
+   "published": "2026-12-29T07:17:37Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Relay - Route each AI agent task to the right model",
+   "link": "https://trynavix.com/",
+   "summary": "",
+   "published": "2026-12-29T07:15:39Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "What changes in AI do you expect for 2027?",
+   "link": "https://news.ycombinator.com/item?id=51100038",
+   "summary": "",
+   "published": "2026-12-29T06:55:16Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "LAIbrary – AI-driven science, checked against the papers, with evidence badges",
+   "link": "https://laibrary.ca/",
+   "summary": "",
+   "published": "2026-12-29T06:48:30Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Hollywood inches towards acceptance of AI",
+   "link": "https://www.rnz.co.nz/life/screens/movies/hollywood-inches-towards-acceptance-of-ai",
+   "summary": "",
+   "published": "2026-12-29T06:44:07Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Job-outreach: agent skill that checks if a remote job is open to you",
+   "link": "https://github.com/Sanoy24/job-outreach-skill",
+   "summary": "",
+   "published": "2026-12-29T06:40:44Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Google Prepares Gemini Helium and Antigravity Agents Menu",
+   "link": "https://www.testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu/",
+   "summary": "",
+   "published": "2026-12-29T06:29:41Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: The Climb, a benchmark for autonomous AI research",
+   "link": "https://the-climb-bench.ai/#/blog",
+   "summary": "",
+   "published": "2026-12-29T06:28:20Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "We analyzed 53,002 AI citations: 88.8% of paid guest-post domains got zero",
+   "link": "https://chatsights.com/blog/ai-search-citation-study-53000-citations",
+   "summary": "",
+   "published": "2026-12-29T06:26:44Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Japan AI List, an Automatic Tracker and Directory of Japan's AI Market",
+   "link": "https://www.japanailist.com/",
+   "summary": "",
+   "published": "2026-12-29T06:22:03Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Sunday Tokens a collection small playable web experiments built with leftover AI",
+   "link": "https://sundaytokens.com",
+   "summary": "",
+   "published": "2026-12-29T06:18:36Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Garage: A 3D repair guide for the 2005 Mazda MX-5",
+   "link": "https://github.com/iprotsiuk/garage",
+   "summary": "",
+   "published": "2026-12-29T06:17:43Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Quack has an AI companion now, Quackie",
+   "link": "https://quackeditor.com/extensions/quack.quackie/",
+   "summary": "",
+   "published": "2026-12-29T06:11:23Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Run ML Kernels on a Phone's CPU, GPU and Hexagon DSP",
+   "link": "https://github.com/quanliew28/OpenUnifiedNPU",
+   "summary": "",
+   "published": "2026-12-29T06:06:20Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Can Your Laptop Replace ChatGPT? Ollama's Co-Founder Explains",
+   "link": "https://www.youtube.com/watch?v=34rtpELmUQw",
+   "summary": "",
+   "published": "2026-12-29T05:52:20Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI is making everything sound the same",
+   "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+   "summary": "",
+   "published": "2026-12-29T05:47:47Z"
+  }
+ ],
+ "total": 40
+}
