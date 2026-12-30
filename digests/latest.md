@@ -1,16 +1,15 @@
-# 2026-12-28 AI 资讯日报（降级·标题清单版）
+# 2026-12-29 AI 资讯日报（降级·标题清单版）
 
 > 模型总结不可用：未配置 OPENROUTER_API_KEY。以下为原始条目，仅供参考。
 
-- **突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答**（量子位）
-- **openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本**（量子位）
-- **MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务**（量子位）
-- **360首次起底“打金”攻击，发布金融行业专项AI安全防护方案**（量子位）
-- **20%任务吃掉80%Token预算！大模型算账指南来了**（量子位）
-- **OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求**（量子位）
-- **Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’**（TechCrunch AI）
-- **Google says it’s adding guardrails to prevent Gemini from weakening cryptography**（TechCrunch AI）
-- **Asia-Pacific ends 2026 on high cyber alert**（TechCrunch AI）
+- **视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重**（量子位）
+- **用iPhone直接开发App，OpenAI新功能把Mac省了**（量子位）
+- **RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！**（量子位）
+- **DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代**（量子位）
+- **AI will get cheaper to use, and pricier to build, in 2027**（TechCrunch AI）
+- **AI’s gift to workers in 2027 could be more security holes to patch**（TechCrunch AI）
+- **Can a word-guessing game keep AI under control?**（TechCrunch AI）
+- **When OpenAI ships your roadmap: 5 lessons for AI founders in 2027**（TechCrunch AI）
 - **Why zombie-ant corpses linger longer**（Ars Technica）
 - **Big scientific publisher down for five days due to cybersecurity incident**（Ars Technica）
 - **2026 was the year that AI changed security forever**（Ars Technica）
@@ -19,19 +18,20 @@
 - **Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine**（Ars Technica）
 - **One of the most intricate planetary missions ever stung by its own complexity**（Ars Technica）
 - **"Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts**（Ars Technica）
-- **US AI regulations, from principles to (a lack of) actions**（Ars Technica）
+- **派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等**（少数派）
+- **社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单**（少数派）
 - **派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等**（少数派）
-- **派早报：国补带动销售超 2.4 万亿，将优化实施机制**（少数派）
-- **都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？**（少数派）
-- **The Big Sleep Theory: When to Sleep in the Era of AI?**（Hacker News）
-- **IP123 AI Proxy**（Hacker News）
-- **AI traffic light system called NoTraffic brings traffic to a standstill**（Hacker News）
-- **Ask HN: Did Anthropic succeed in their quest to become the most hated company?**（Hacker News）
-- **Show HN: Relay - Route each AI agent task to the right model**（Hacker News）
-- **What changes in AI do you expect for 2027?**（Hacker News）
-- **LAIbrary – AI-driven science, checked against the papers, with evidence badges**（Hacker News）
-- **Hollywood inches towards acceptance of AI**（Hacker News）
-- **Show HN: Job-outreach: agent skill that checks if a remote job is open to you**（Hacker News）
+- **Turning Amazon's FireTV Stick into an over-the-air spying device [video]**（Hacker News）
+- **The threat of destructive embedded wiper malware against critical infrastructure [video]**（Hacker News）
+- **Andrew Sutherland (MIT) – Human Mathematicians in the Age of AI [video]**（Hacker News）
+- **Meta has been selling a sunny story about AI**（Hacker News）
+- **The case of the 500-mile email**（Hacker News）
+- **How Megaspeed Became a Conduit for Nvidia Chips to China**（Hacker News）
+- **Mustafa Suleyman: 15 Predictions for AI in 2027**（Hacker News）
+- **Production Guardrails from Shipping AI Video Adapters to Open-Source Editors**（Hacker News）
+- **Ask HN: Who else misses The Grove – Fillmore?**（Hacker News）
+- **Singapore Cyberattacks Expose Records as AI Fuels Hacking Threats**（Hacker News）
+- **Claude users erupt over Anthropic's hidden tracking tool**（Hacker News）
 
 ---
-*生成：GitHub Actions + 免费模型 degraded · 条目数 40 · 零积分*
+*生成：GitHub Actions + 免费模型 degraded · 条目数 39 · 零积分*

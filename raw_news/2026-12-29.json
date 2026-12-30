@@ -1,0 +1,283 @@
+{
+ "generated_at": "2026-12-30T15:40:00.782291+08:00",
+ "window": [
+  "2026-12-29T00:00:00+08:00",
+  "2026-12-30T00:00:00+08:00"
+ ],
+ "items": [
+  {
+   "source": "量子位",
+   "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+   "link": "https://www.qbitai.com/2026/12/520025.html",
+   "summary": "国产算力快速适配",
+   "published": "2026-12-29T14:47:36+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+   "link": "https://www.qbitai.com/2026/12/520014.html",
+   "summary": "OpenAI又把编程门槛打下来了！",
+   "published": "2026-12-29T12:56:02+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+   "link": "https://www.qbitai.com/2026/12/519999.html",
+   "summary": "教机器人新本领，只需三步",
+   "published": "2026-12-29T11:17:30+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+   "link": "https://www.qbitai.com/2026/12/519988.html",
+   "summary": "“Agent一天，地上一年”",
+   "published": "2026-12-29T10:51:21+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "published": "2026-12-29T23:45:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "published": "2026-12-29T06:30:28+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Can a word-guessing game keep AI under control?",
+   "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "published": "2026-12-29T05:27:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "published": "2026-12-29T04:33:01+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Why zombie-ant corpses linger longer",
+   "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+   "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+   "published": "2026-12-29T01:05:07+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Big scientific publisher down for five days due to cybersecurity incident",
+   "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+   "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+   "published": "2026-12-28T23:13:05+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "2026 was the year that AI changed security forever",
+   "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+   "published": "2026-12-28T21:00:38+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+   "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+   "summary": "This holiday season, give the gift of repairability.",
+   "published": "2026-12-25T19:00:28+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+   "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+   "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+   "published": "2026-12-24T20:00:10+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+   "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+   "published": "2026-12-24T05:00:50+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "One of the most intricate planetary missions ever stung by its own complexity",
+   "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+   "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+   "published": "2026-12-24T03:00:10+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+   "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+   "summary": "Without good prompts, AI writes too many words too quickly.",
+   "published": "2026-12-24T02:30:32+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
+   "link": "https://sspai.com/post/121914",
+   "summary": "腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。 查看全文",
+   "published": "2026-12-30T07:54:14+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+   "link": "https://sspai.com/post/121846",
+   "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
+   "published": "2026-12-29T17:03:00+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+   "link": "https://sspai.com/post/121835",
+   "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ... 查看全文",
+   "published": "2026-12-29T08:26:12+08:00"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Turning Amazon's FireTV Stick into an over-the-air spying device [video]",
+   "link": "https://media.ccc.de/v/40c3-2662-always-listening-turning-amazon-s-firetv-stick-into-an-over-the-air-spying-device",
+   "summary": "",
+   "published": "2026-12-30T07:34:27Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "The threat of destructive embedded wiper malware against critical infrastructure [video]",
+   "link": "https://media.ccc.de/v/40c3-2987-have-you-tried-turning-it-off-and-on-again-the-rising-threat-of-destructive-embedded-wiper-malware-against-critical-infrastructure",
+   "summary": "",
+   "published": "2026-12-30T07:31:45Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Andrew Sutherland (MIT) – Human Mathematicians in the Age of AI [video]",
+   "link": "https://www.youtube.com/watch?v=CowYT-TOqgg",
+   "summary": "",
+   "published": "2026-12-30T07:29:29Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Meta has been selling a sunny story about AI",
+   "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "summary": "",
+   "published": "2026-12-30T07:19:52Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "The case of the 500-mile email",
+   "link": "https://www.ibiblio.org/harris/500milemail.html",
+   "summary": "",
+   "published": "2026-12-30T07:16:28Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+   "summary": "",
+   "published": "2026-12-30T07:14:15Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Mustafa Suleyman: 15 Predictions for AI in 2027",
+   "link": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+   "summary": "",
+   "published": "2026-12-30T07:06:41Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Production Guardrails from Shipping AI Video Adapters to Open-Source Editors",
+   "link": "https://wyun100.github.io/ai-video-mcp-cookbook/posts/6-production-guardrails-from-shipping-ai-video-adapters-to-open-source-editors/",
+   "summary": "",
+   "published": "2026-12-30T07:03:46Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Ask HN: Who else misses The Grove – Fillmore?",
+   "link": "https://news.ycombinator.com/item?id=51115436",
+   "summary": "",
+   "published": "2026-12-30T07:02:00Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Singapore Cyberattacks Expose Records as AI Fuels Hacking Threats",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-30/singapore-cyberattacks-expose-millions-of-records-as-ai-fuels-hacking-threats",
+   "summary": "",
+   "published": "2026-12-30T06:40:43Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Claude users erupt over Anthropic's hidden tracking tool",
+   "link": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+   "summary": "",
+   "published": "2026-12-30T06:35:45Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Godot 4.8 game template with Gemini (Planner) & Antigravity (Builder)",
+   "link": "https://github.com/sanjsanj/godot-gemini-antigravity",
+   "summary": "",
+   "published": "2026-12-30T06:25:29Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "How Elon Musk Became a One-Man Superpower in the Ukraine War",
+   "link": "https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a",
+   "summary": "",
+   "published": "2026-12-30T06:25:05Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Chinese GPU maker Moore Threads teases Lushan card with 50X more ray tracing",
+   "link": "https://www.tomshardware.com/pc-components/gpus/chinese-gpu-maker-moore-threads-teases-lushan-card-with-15x-gaming-gains-50x-more-ray-tracing-brings-up-to-64-gb-of-memory-multi-frame-generation-and-directx-12-ultimate",
+   "summary": "",
+   "published": "2026-12-30T06:20:09Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Most of your Claude bill is probably the model rereading the conversation",
+   "link": "https://ajaychavda.com/blog/most-of-your-claude-bill-is-probably-the-model-rereading-the-conversation",
+   "summary": "",
+   "published": "2026-12-30T06:18:47Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Earn cash for seeding our AI music",
+   "link": "https://bittorrented.com/free-music/seed",
+   "summary": "",
+   "published": "2026-12-30T05:55:09Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Velocity – Fast Agentic Dev Framework for Rust",
+   "link": "https://github.com/CurtisDSlone/Velocity",
+   "summary": "",
+   "published": "2026-12-30T05:54:21Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Anthropic refused $100k refund to AI researcher",
+   "link": "https://twitter.com/VictorTaelin/status/2138069426578805175",
+   "summary": "",
+   "published": "2026-12-30T05:54:05Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Anthropic Is No Longer Run by Humans: Shadow Swarm of AI Agents Runs It",
+   "link": "https://x.com/i/broadcasts/2evloqLPXJAybX",
+   "summary": "",
+   "published": "2026-12-30T05:43:13Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Fetch the Paid Models in Sketchfab",
+   "link": "https://github.com/abolfazldaneshmand/sketchfetch",
+   "summary": "",
+   "published": "2026-12-30T05:39:57Z"
+  }
+ ],
+ "total": 39
+}
