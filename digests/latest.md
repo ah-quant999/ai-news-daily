@@ -1,37 +1,37 @@
-# 2026-12-29 AI 资讯日报（降级·标题清单版）
+# 2026-12-30 AI 资讯日报（降级·标题清单版）
 
 > 模型总结不可用：未配置 OPENROUTER_API_KEY。以下为原始条目，仅供参考。
 
-- **视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重**（量子位）
-- **用iPhone直接开发App，OpenAI新功能把Mac省了**（量子位）
-- **RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！**（量子位）
-- **DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代**（量子位）
-- **AI will get cheaper to use, and pricier to build, in 2027**（TechCrunch AI）
-- **AI’s gift to workers in 2027 could be more security holes to patch**（TechCrunch AI）
-- **Can a word-guessing game keep AI under control?**（TechCrunch AI）
-- **When OpenAI ships your roadmap: 5 lessons for AI founders in 2027**（TechCrunch AI）
+- **这款空间相机抢先打入硅谷供应链，数据荒有解了！**（量子位）
+- **国产GPU高光时刻：这片晶圆，纯国产的！**（量子位）
+- **元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂**（量子位）
+- **高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%**（量子位）
+- **小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型**（量子位）
+- **B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐**（量子位）
+- **阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一**（量子位）
+- **How to get the AI pop-ups in your Google Docs to go away**（TechCrunch AI）
+- **Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture**（TechCrunch AI）
+- **We dug, we pestered, we published: our favorite scoops of 2026**（TechCrunch AI）
+- **XPeng CEO says humanoid robots could become more profitable than its cars**（TechCrunch AI）
+- **Nvidia’s biggest startup bets since 2023, from AI labs to robots**（TechCrunch AI）
+- **Customers paid the price for smart gadget companies’ growing pains in 2026**（Ars Technica）
+- **Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.**（Ars Technica）
 - **Why zombie-ant corpses linger longer**（Ars Technica）
 - **Big scientific publisher down for five days due to cybersecurity incident**（Ars Technica）
 - **2026 was the year that AI changed security forever**（Ars Technica）
 - **My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to**（Ars Technica）
 - **We made some big predictions for 2026 in spaceflight. How did we do?**（Ars Technica）
-- **Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine**（Ars Technica）
-- **One of the most intricate planetary missions ever stung by its own complexity**（Ars Technica）
-- **"Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts**（Ars Technica）
+- **派早报：阿里巴巴推出 Qwen 系列新款模型等**（少数派）
 - **派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等**（少数派）
 - **社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单**（少数派）
-- **派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等**（少数派）
-- **Turning Amazon's FireTV Stick into an over-the-air spying device [video]**（Hacker News）
-- **The threat of destructive embedded wiper malware against critical infrastructure [video]**（Hacker News）
-- **Andrew Sutherland (MIT) – Human Mathematicians in the Age of AI [video]**（Hacker News）
-- **Meta has been selling a sunny story about AI**（Hacker News）
-- **The case of the 500-mile email**（Hacker News）
-- **How Megaspeed Became a Conduit for Nvidia Chips to China**（Hacker News）
-- **Mustafa Suleyman: 15 Predictions for AI in 2027**（Hacker News）
-- **Production Guardrails from Shipping AI Video Adapters to Open-Source Editors**（Hacker News）
-- **Ask HN: Who else misses The Grove – Fillmore?**（Hacker News）
-- **Singapore Cyberattacks Expose Records as AI Fuels Hacking Threats**（Hacker News）
-- **Claude users erupt over Anthropic's hidden tracking tool**（Hacker News）
+- **Zero-Code AI Product Video Pipelines with Dify Plugin and N8n Verified Node**（Hacker News）
+- **Ask HN: What's your moat when OpenAI or Anthropic builds your core feature?**（Hacker News）
+- **Reverse Engineering Apple Mail**（Hacker News）
+- **Some ways AI use may be stunting your growth**（Hacker News）
+- **Show HN: Scrim UI – 197 React motion, shader, and AI UI components**（Hacker News）
+- **FLEY AI Terminal Windows or Linux**（Hacker News）
+- **I Am Once Again Calling for Regulators to Regulate**（Hacker News）
+- **Show HN: Taiko - native sample manager for Mac with auto tagging and MCP**（Hacker News）
 
 ---
-*生成：GitHub Actions + 免费模型 degraded · 条目数 39 · 零积分*
+*生成：GitHub Actions + 免费模型 degraded · 条目数 42 · 零积分*
