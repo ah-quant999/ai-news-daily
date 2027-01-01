@@ -1,37 +1,37 @@
-# 2026-12-30 AI 资讯日报（降级·标题清单版）
+# 2026-12-31 AI 资讯日报（降级·标题清单版）
 
 > 模型总结不可用：未配置 OPENROUTER_API_KEY。以下为原始条目，仅供参考。
 
-- **这款空间相机抢先打入硅谷供应链，数据荒有解了！**（量子位）
-- **国产GPU高光时刻：这片晶圆，纯国产的！**（量子位）
-- **元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂**（量子位）
-- **高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%**（量子位）
-- **小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型**（量子位）
-- **B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐**（量子位）
-- **阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一**（量子位）
+- **这年头具身大模型的就业面，属实有点广了啊…**（量子位）
+- **亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞**（量子位）
+- **马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗**（量子位）
+- **清华三兄弟：Skydive还需要更本质的创新**（量子位）
+- **全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！**（量子位）
+- **Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」**（量子位）
+- **国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo**（量子位）
+- **200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了**（量子位）
+- **威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地**（量子位）
+- **AI is coming up with math that even experts find strange**（TechCrunch AI）
+- **The AI graveyard: a running list of projects and startups that didn’t make it**（TechCrunch AI）
 - **How to get the AI pop-ups in your Google Docs to go away**（TechCrunch AI）
 - **Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture**（TechCrunch AI）
 - **We dug, we pestered, we published: our favorite scoops of 2026**（TechCrunch AI）
 - **XPeng CEO says humanoid robots could become more profitable than its cars**（TechCrunch AI）
 - **Nvidia’s biggest startup bets since 2023, from AI labs to robots**（TechCrunch AI）
+- **AI will get cheaper to use, and pricier to build, in 2027**（TechCrunch AI）
+- **AI’s gift to workers in 2027 could be more security holes to patch**（TechCrunch AI）
+- **Can a word-guessing game keep AI under control?**（TechCrunch AI）
+- **When OpenAI ships your roadmap: 5 lessons for AI founders in 2027**（TechCrunch AI）
+- **Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’**（TechCrunch AI）
+- **Google says it’s adding guardrails to prevent Gemini from weakening cryptography**（TechCrunch AI）
+- **Asia-Pacific ends 2026 on high cyber alert**（TechCrunch AI）
+- **North Korean crypto hacks are reportedly powered by AI and social engineering**（TechCrunch AI）
+- **Study finds AI chatbots abandon safe medical advice when users push back**（TechCrunch AI）
+- **2026 was the year AI pace-quitting became a thing**（TechCrunch AI）
+- **In defense of OpenAI’s anti-capitalist poet AI agents**（TechCrunch AI）
+- **Why tech made us feel insane this year**（TechCrunch AI）
+- **Popular to-do app Things now works with ChatGPT and Claude**（TechCrunch AI）
 - **Customers paid the price for smart gadget companies’ growing pains in 2026**（Ars Technica）
-- **Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.**（Ars Technica）
-- **Why zombie-ant corpses linger longer**（Ars Technica）
-- **Big scientific publisher down for five days due to cybersecurity incident**（Ars Technica）
-- **2026 was the year that AI changed security forever**（Ars Technica）
-- **My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to**（Ars Technica）
-- **We made some big predictions for 2026 in spaceflight. How did we do?**（Ars Technica）
-- **派早报：阿里巴巴推出 Qwen 系列新款模型等**（少数派）
-- **派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等**（少数派）
-- **社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单**（少数派）
-- **Zero-Code AI Product Video Pipelines with Dify Plugin and N8n Verified Node**（Hacker News）
-- **Ask HN: What's your moat when OpenAI or Anthropic builds your core feature?**（Hacker News）
-- **Reverse Engineering Apple Mail**（Hacker News）
-- **Some ways AI use may be stunting your growth**（Hacker News）
-- **Show HN: Scrim UI – 197 React motion, shader, and AI UI components**（Hacker News）
-- **FLEY AI Terminal Windows or Linux**（Hacker News）
-- **I Am Once Again Calling for Regulators to Regulate**（Hacker News）
-- **Show HN: Taiko - native sample manager for Mac with auto tagging and MCP**（Hacker News）
 
 ---
-*生成：GitHub Actions + 免费模型 degraded · 条目数 42 · 零积分*
+*生成：GitHub Actions + 免费模型 degraded · 条目数 45 · 零积分*
