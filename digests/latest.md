@@ -1,16 +1,15 @@
-# 2026-12-31 AI 资讯日报（降级·标题清单版）
+# 2027-01-01 AI 资讯日报（降级·标题清单版）
 
 > 模型总结不可用：未配置 OPENROUTER_API_KEY。以下为原始条目，仅供参考。
 
-- **这年头具身大模型的就业面，属实有点广了啊…**（量子位）
-- **亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞**（量子位）
-- **马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗**（量子位）
-- **清华三兄弟：Skydive还需要更本质的创新**（量子位）
-- **全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！**（量子位）
-- **Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」**（量子位）
-- **国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo**（量子位）
-- **200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了**（量子位）
-- **威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地**（量子位）
+- **爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力**（量子位）
+- **把AI训疯的研究，顶会ICLR给全满分**（量子位）
+- **一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了**（量子位）
+- **越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器**（量子位）
+- **OpenAI也在偷偷回传用户隐私数据……**（量子位）
+- **中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善**（量子位）
+- **开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行**（量子位）
+- **How to regain control of your feed if you’re sticking with social media**（TechCrunch AI）
 - **AI is coming up with math that even experts find strange**（TechCrunch AI）
 - **The AI graveyard: a running list of projects and startups that didn’t make it**（TechCrunch AI）
 - **How to get the AI pop-ups in your Google Docs to go away**（TechCrunch AI）
@@ -30,7 +29,8 @@
 - **2026 was the year AI pace-quitting became a thing**（TechCrunch AI）
 - **In defense of OpenAI’s anti-capitalist poet AI agents**（TechCrunch AI）
 - **Why tech made us feel insane this year**（TechCrunch AI）
-- **Popular to-do app Things now works with ChatGPT and Claude**（TechCrunch AI）
+- **Disney rings in the new year with full trailer for Ahsoka S2**（Ars Technica）
+- **Physical AI’s big year came with warning signs of a possible slowdown**（Ars Technica）
 - **Customers paid the price for smart gadget companies’ growing pains in 2026**（Ars Technica）
 
 ---

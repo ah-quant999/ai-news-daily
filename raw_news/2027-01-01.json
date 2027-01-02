@@ -1,0 +1,388 @@
+{
+ "generated_at": "2027-01-02T15:33:46.328223+08:00",
+ "window": [
+  "2027-01-01T00:00:00+08:00",
+  "2027-01-02T00:00:00+08:00"
+ ],
+ "items": [
+  {
+   "source": "量子位",
+   "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+   "link": "https://www.qbitai.com/2027/01/520632.html",
+   "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+   "published": "2027-01-01T22:33:22+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "把AI训疯的研究，顶会ICLR给全满分",
+   "link": "https://www.qbitai.com/2027/01/520618.html",
+   "summary": "岁月静好的数据也能训出“降临派”AI。",
+   "published": "2027-01-01T16:24:00+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+   "link": "https://www.qbitai.com/2027/01/520603.html",
+   "summary": "16张卡单月抠出10万利润",
+   "published": "2027-01-01T16:22:55+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+   "link": "https://www.qbitai.com/2027/01/520542.html",
+   "summary": "刚道歉又翻车了……",
+   "published": "2027-01-01T15:36:24+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "OpenAI也在偷偷回传用户隐私数据……",
+   "link": "https://www.qbitai.com/2027/01/520518.html",
+   "summary": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+   "published": "2027-01-01T15:35:00+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善",
+   "link": "https://www.qbitai.com/2027/01/520502.html",
+   "summary": "每天摄入的热量少了，身体里的什么变了？",
+   "published": "2027-01-01T15:33:15+08:00"
+  },
+  {
+   "source": "量子位",
+   "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+   "link": "https://www.qbitai.com/2027/01/520456.html",
+   "summary": "Siri这下怕是真要提前退休了。",
+   "published": "2027-01-01T15:31:09+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "published": "2027-01-02T02:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "AI is coming up with math that even experts find strange",
+   "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "published": "2027-01-01T03:27:58+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "published": "2027-01-01T02:30:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "published": "2026-12-30T23:27:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "published": "2026-12-30T08:02:26+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "published": "2026-12-30T07:23:56+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "published": "2026-12-30T04:15:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "published": "2026-12-30T00:05:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "published": "2026-12-29T23:45:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "published": "2026-12-29T06:30:28+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Can a word-guessing game keep AI under control?",
+   "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "published": "2026-12-29T05:27:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "published": "2026-12-29T04:33:01+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "published": "2026-12-28T06:15:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "published": "2026-12-28T03:32:22+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "published": "2026-12-28T01:00:00+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "published": "2026-12-27T05:30:32+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "published": "2026-12-27T02:25:12+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "published": "2026-12-26T07:25:29+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "published": "2026-12-25T06:32:42+08:00"
+  },
+  {
+   "source": "TechCrunch AI",
+   "title": "Why tech made us feel insane this year",
+   "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+   "published": "2026-12-25T00:01:28+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+   "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+   "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+   "published": "2027-01-01T22:11:07+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+   "published": "2027-01-01T20:00:59+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+   "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+   "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+   "published": "2026-12-30T21:00:27+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+   "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+   "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+   "published": "2026-12-30T20:00:04+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Why zombie-ant corpses linger longer",
+   "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+   "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+   "published": "2026-12-29T01:05:07+08:00"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Big scientific publisher down for five days due to cybersecurity incident",
+   "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+   "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+   "published": "2026-12-28T23:13:05+08:00"
+  },
+  {
+   "source": "少数派",
+   "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
+   "link": "https://sspai.com/post/121983",
+   "summary": "deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。 查看全文",
+   "published": "2026-12-31T08:41:56+08:00"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Domination: A contrarian view of AI risk",
+   "link": "https://matthewbutterick.com/chron/domination.html",
+   "summary": "",
+   "published": "2027-01-02T07:29:03Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Tailr is a free and open-source job application autofiller using MCP",
+   "link": "https://tailr-oxzj.onrender.com/",
+   "summary": "",
+   "published": "2027-01-02T07:20:52Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Tell HN: GitHub blocks registration with email addresses such as Outlook",
+   "link": "https://news.ycombinator.com/item?id=51157319",
+   "summary": "",
+   "published": "2027-01-02T07:20:29Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Fast and Reliable VPN Home Without Tailscale",
+   "link": "https://blog.feld.me/posts/2027/01/fast-and-reliable-vpn-home-without-tailscale/",
+   "summary": "",
+   "published": "2027-01-02T07:12:22Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Conheça o Muse AI – Seu agente pessoal de inteligência artificial",
+   "link": "https://muse.ai/join",
+   "summary": "",
+   "published": "2027-01-02T07:08:46Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: PetCall – Turn a spare iPad/phone into an on-device AI pet monitor",
+   "link": "https://orangestudiogo.pages.dev/petcall",
+   "summary": "",
+   "published": "2027-01-02T06:25:28Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Quasnooze is a local-first AI assistant that verifies its actions",
+   "link": "https://github.com/RANJITHROSAN17/Quasnooze",
+   "summary": "",
+   "published": "2027-01-02T06:18:52Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "1. Ask HN: Are touchpads and nested menus training us to work slower?",
+   "link": "https://news.ycombinator.com/item?id=51156951",
+   "summary": "",
+   "published": "2027-01-02T06:15:12Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "ProjectDiscovery's AI agents shipped a signed credential stealer in 3 hours",
+   "link": "https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident",
+   "summary": "",
+   "published": "2027-01-02T06:09:53Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Anti-Slop, Rules for AI coding agents to filter low-quality UI and code",
+   "link": "https://github.com/miqdadbadjuber/anti-slop",
+   "summary": "",
+   "published": "2027-01-02T06:07:33Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "AI Companies Face Backlash over Mishandling of User Data",
+   "link": "https://www.wsj.com/tech/ai/ai-companies-face-backlash-over-mishandling-of-user-data-e7187356",
+   "summary": "",
+   "published": "2027-01-02T06:06:32Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Paul Krugman talking with Gary Gensler about the economic risks of AI and more",
+   "link": "https://paulkrugman.substack.com/p/talking-with-gary-gensler",
+   "summary": "",
+   "published": "2027-01-02T05:47:12Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "What does AI hold for non-AI developers?",
+   "link": "https://news.ycombinator.com/item?id=51156743",
+   "summary": "",
+   "published": "2027-01-02T05:43:58Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Freehand: An agent harness that leaves the decisions to the model",
+   "link": "https://github.com/microsoft/FreeHand",
+   "summary": "",
+   "published": "2027-01-02T05:27:21Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Incoming US House speaker Jeffries urges AI pause",
+   "link": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/",
+   "summary": "",
+   "published": "2027-01-02T05:25:40Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Miser – AI Gateway – Security-First",
+   "link": "https://github.com/rshetty/miser",
+   "summary": "",
+   "published": "2027-01-02T05:19:20Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "My framework for AI-free game dev",
+   "link": "https://www.joelotter.com/posts/2026/12/ai-free-dev/#fnref:1",
+   "summary": "",
+   "published": "2027-01-02T05:17:31Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+   "link": "https://arxiv.org/abs/2612.31265",
+   "summary": "",
+   "published": "2027-01-02T05:14:59Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Wardori – Fail-closed AppSec brake for AI agents (Go, Apache-2.0)",
+   "link": "https://github.com/Nguyenybin2015/wardori",
+   "summary": "",
+   "published": "2027-01-02T05:08:50Z"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Anthropic shared chat titles and location data with Sift for 18 months",
+   "link": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+   "summary": "",
+   "published": "2027-01-02T04:25:13Z"
+  }
+ ],
+ "total": 54
+}
